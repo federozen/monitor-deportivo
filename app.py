@@ -1,9 +1,7 @@
 import streamlit as st
-import asyncio
-from playwright.async_api import async_playwright
-import nest_asyncio
-
-nest_asyncio.apply()
+import requests
+from bs4 import BeautifulSoup
+import concurrent.futures
 
 st.set_page_config(
     page_title="📰 Monitor Deportivo",
@@ -64,7 +62,12 @@ MEDIOS = {
     "Olé Últimas": "https://www.ole.com.ar/ultimas-noticias",
 }
 
-# Selector de medios
+HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36",
+    "Accept-Language": "es-AR,es;q=0.9",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+}
+
 st.sidebar.header("🗂️ Filtros")
 todos = st.sidebar.checkbox("Seleccionar todos", value=True)
 
@@ -79,71 +82,54 @@ else:
 
 max_titulares = st.sidebar.slider("Titulares por medio", min_value=3, max_value=20, value=10)
 
-col1, col2 = st.columns([3, 1])
-with col1:
-    iniciar = st.button("🔍 Scrapear ahora", type="primary", use_container_width=True)
-with col2:
-    st.write("")
+iniciar = st.button("🔍 Scrapear ahora", type="primary", use_container_width=True)
 
 
-async def scrape_medio(page, nombre, url, max_t):
+def scrape_medio(args):
+    nombre, url, max_t = args
     try:
-        await page.goto(url, wait_until="domcontentloaded", timeout=45000)
-        titulos = await page.evaluate("""() => {
-            const selectors = 'h1, h2, h3, .title, .headline, .article-title, .news-title';
-            const elements = document.querySelectorAll(selectors);
-            return Array.from(elements)
-                .map(el => el.innerText.trim())
-                .filter(text => text.length > 18);
-        }""")
+        resp = requests.get(url, headers=HEADERS, timeout=15)
+        resp.raise_for_status()
+        soup = BeautifulSoup(resp.text, "html.parser")
+
+        titulos = []
+        for tag in soup.find_all(["h1", "h2", "h3"]):
+            texto = tag.get_text(separator=" ", strip=True)
+            if len(texto) > 18:
+                titulos.append(texto)
+
+        for clase in ["title", "headline", "article-title", "news-title", "entry-title"]:
+            for el in soup.find_all(class_=lambda c: c and clase in c.lower()):
+                texto = el.get_text(separator=" ", strip=True)
+                if len(texto) > 18:
+                    titulos.append(texto)
+
         unicos = list(dict.fromkeys(titulos))[:max_t]
         return nombre, unicos, None
+
     except Exception as e:
         return nombre, [], str(e)[:120]
-
-
-async def run_scraping(medios_sel, max_t):
-    resultados = []
-    async with async_playwright() as p:
-        browser = await p.chromium.launch(
-            headless=True,
-            args=["--no-sandbox", "--disable-setuid-sandbox"]
-        )
-        context = await browser.new_context(
-            user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36"
-        )
-        page = await context.new_page()
-        for nombre in medios_sel:
-            url = MEDIOS[nombre]
-            resultado = await scrape_medio(page, nombre, url, max_t)
-            resultados.append(resultado)
-        await browser.close()
-    return resultados
 
 
 if iniciar:
     if not seleccionados:
         st.warning("Seleccioná al menos un portal.")
     else:
-        st.info(f"Scrapeando {len(seleccionados)} portales... esto puede tardar unos minutos ⏳")
-        progress = st.progress(0)
-        resultados_contenedor = st.container()
+        st.info(f"Consultando {len(seleccionados)} portales... ⏳")
+        args_list = [(nombre, MEDIOS[nombre], max_titulares) for nombre in seleccionados]
 
-        with st.spinner("Navegando los sitios..."):
-            resultados = asyncio.get_event_loop().run_until_complete(
-                run_scraping(seleccionados, max_titulares)
-            )
+        with st.spinner("Descargando noticias..."):
+            with concurrent.futures.ThreadPoolExecutor(max_workers=8) as executor:
+                resultados = list(executor.map(scrape_medio, args_list))
 
-        progress.progress(100)
         st.success(f"✅ Listo! Se procesaron {len(seleccionados)} portales.")
 
-        # Mostrar en columnas de a 2
         cols = st.columns(2)
         for i, (nombre, titulos, error) in enumerate(resultados):
             with cols[i % 2]:
                 st.markdown(f'<div class="titulo-medio">📌 {nombre}</div>', unsafe_allow_html=True)
                 if error:
-                    st.markdown(f'<div class="error-box">⚠️ Error: {error}</div>', unsafe_allow_html=True)
+                    st.markdown(f'<div class="error-box">⚠️ {error}</div>', unsafe_allow_html=True)
                 elif titulos:
                     for t in titulos:
                         st.markdown(f'<div class="titular">• {t}</div>', unsafe_allow_html=True)

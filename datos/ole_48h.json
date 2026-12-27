@@ -1,7 +1,7 @@
 {
-  "consulta_argentina": "2026-12-27T00:51:52.263443-03:00",
-  "desde_argentina": "2026-12-25T00:51:52.263443-03:00",
-  "hasta_argentina": "2026-12-27T00:51:52.263443-03:00",
+  "consulta_argentina": "2026-12-27T09:37:59.641302-03:00",
+  "desde_argentina": "2026-12-25T09:37:59.641302-03:00",
+  "hasta_argentina": "2026-12-27T09:37:59.641302-03:00",
   "cobertura": "parcial",
   "motivos": [
     "No se verificó cobertura exhaustiva de la ventana",
@@ -11,7 +11,7 @@
     {
       "url": "https://www.ole.com.ar/ultimas-noticias",
       "status": "ok",
-      "nuevas": 28
+      "nuevas": 29
     },
     {
       "url": "https://www.ole.com.ar/ultimas-noticias/page/2",
@@ -61,12 +61,17 @@
     {
       "url": "https://www.ole.com.ar/ultimas-noticias/page/11",
       "status": "ok",
-      "nuevas": 20
+      "nuevas": 12
     },
     {
       "url": "https://www.ole.com.ar/ultimas-noticias/page/12",
       "status": "ok",
-      "nuevas": 22
+      "nuevas": 26
+    },
+    {
+      "url": "https://www.ole.com.ar/ultimas-noticias/page/13",
+      "status": "ok",
+      "nuevas": 3
     }
   ],
   "registros": [
@@ -89,6 +94,55 @@
       "titulo": "Así fue la temporada 2026 para Alpine",
       "publicacion": "2026-12-26T15:41:51-03:00",
       "actualizacion": "2026-12-26T15:48:26-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/river-plate/river-plate-santiago-espindola_0_TmT4wr9YDQ.html",
+      "titulo": "Las anécdotas del formador de Santi Espíndola: \"Se iba a cazar liebres y llegaba tarde a los partidos, ja\"",
+      "publicacion": "2026-12-27T09:23:48-03:00",
+      "actualizacion": "2026-12-27T09:23:48-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/estudiantes/estudiantes-marchesin-acordado-sucesor-muslera_0_n36FLiVCCo.html",
+      "titulo": "Estudiantes: Marchesin tiene todo acordado para ser el sucesor de Muslera",
+      "publicacion": "2026-12-27T09:21:43-03:00",
+      "actualizacion": "2026-12-27T09:21:43-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/talleres/talleres-frank-kudelka-primera-entrenamiento_0_bRnqblU9OY.html",
+      "titulo": "Kudelka dirigió su primera práctica en Talleres: \"Vengo a que seamos mejores\"",
+      "publicacion": "2026-12-27T08:35:04-03:00",
+      "actualizacion": "2026-12-27T08:35:04-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/futbol-internacional/brighton-premier-league-champions-league-alexis-mac-allister-valentin-barco_0_1OjetLmWkG.html",
+      "titulo": "Scouts por todo el mundo, big data y un dueño jugador de póker: el método Brighton sensación en la Premier League",
+      "publicacion": "2026-12-27T07:54:54-03:00",
+      "actualizacion": "2026-12-27T07:54:54-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/futbol-internacional/dylan-aquino-gol-union-saint-gilloise-lanus-video_0_XLGRfkAcbf.html",
+      "titulo": "Supo ser la joya de Lanús, fue vendido en una cifra millonaria y marcó su primer gol en la liga de Bélgica",
+      "publicacion": "2026-12-27T07:52:58-03:00",
+      "actualizacion": "2026-12-27T08:04:22-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/agenda-deportiva/agenda-ole-futbol-domingo-27-diciembre-2026-manchester-united-arsenal-cristiano-ronaldo-mauricio-pochettino_0_D35vsROGLZ.html",
+      "titulo": "Manchester United, Chelsea, Arsenal y Cristiano Ronaldo: la agenda del fútbol de este domingo 27 de diciembre",
+      "publicacion": "2026-12-27T07:00:51-03:00",
+      "actualizacion": "2026-12-27T07:00:51-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/river-plate/cristianmedina-nicolastagliafico-leonardoponzio-stefanodicarlo-alexarce-yassinebounou-alvaromontoro-maurocoronel-lucasmartinezquarta-franciscoalvarez_0_WiHJAyrVeo.html",
+      "titulo": "El mapa del mercado de River: quiénes pueden llegar y de qué depende",
+      "publicacion": "2026-12-27T06:00:49-03:00",
+      "actualizacion": "2026-12-27T06:00:49-03:00",
       "estado_fecha": "publicada en ventana"
     },
     {
@@ -222,48 +276,6 @@
       "titulo": "El ranking que pone a Correa entre los mejores del fútbol argentino",
       "publicacion": "2026-12-26T18:08:34-03:00",
       "actualizacion": "2026-12-26T18:08:34-03:00",
-      "estado_fecha": "publicada en ventana"
-    },
-    {
-      "url": "https://www.ole.com.ar/futbol-internacional/cristiano-ronaldo-diogo-costa-salida-seleccion-portugal_0_14k0yUeiQ9.html",
-      "titulo": "El arquero de Portugal recordó el conflicto entre Cristiano y Jorge Jesús: \"La energía no era buena\"",
-      "publicacion": "2026-12-26T18:07:41-03:00",
-      "actualizacion": "2026-12-26T18:08:32-03:00",
-      "estado_fecha": "publicada en ventana"
-    },
-    {
-      "url": "https://www.ole.com.ar/basquet/olimpia-milano-volcada-leandro-bolmaro-duro-accidente-euroliga-momento-aterrador_0_eBmZGpn9zb.html",
-      "titulo": "Bolmaro rompió el silencio tras su impactante caída en la Euroliga: “Fue un momento aterrador”",
-      "publicacion": "2026-12-26T18:00:48-03:00",
-      "actualizacion": "2026-12-26T18:02:03-03:00",
-      "estado_fecha": "publicada en ventana"
-    },
-    {
-      "url": "https://www.ole.com.ar/huracan/comenzo-pretemporada-huracan-quemita-matias-biscya-dt-refuerzos-bajas-equipo-galindez_0_P3ch0urpQe.html",
-      "titulo": "Con Biscay al mando, comenzó la pretemporada de Huracán en La Quemita",
-      "publicacion": "2026-12-26T17:50:56-03:00",
-      "actualizacion": "2026-12-26T17:50:56-03:00",
-      "estado_fecha": "publicada en ventana"
-    },
-    {
-      "url": "https://www.ole.com.ar/informacion-general/fernando-belluschi-bar-river-san-lorenzo_0_v94Aa6FkZJ.html",
-      "titulo": "De ser campeón con San Lorenzo y jugar en la Selección a ser el dueño de un bar en Río Cuarto",
-      "publicacion": "2026-12-26T17:37:13-03:00",
-      "actualizacion": "2026-12-26T17:37:13-03:00",
-      "estado_fecha": "publicada en ventana"
-    },
-    {
-      "url": "https://www.ole.com.ar/futbol-internacional/delantero-pochettino-manchester-united-polemica-mundial_0_LgcD3qSY15.html",
-      "titulo": "La jugada de Pochettino para salvar al Manchester United: ¿va por el delantero de la gran polémica del Mundial 2026?",
-      "publicacion": "2026-12-26T17:13:56-03:00",
-      "actualizacion": "2026-12-26T17:13:56-03:00",
-      "estado_fecha": "publicada en ventana"
-    },
-    {
-      "url": "https://www.ole.com.ar/futbol-internacional/inglaterra/crystal-palace-vs-arsenal-horario-tv-formaciones-premier-league_0_llrQlMSmZT.html",
-      "titulo": "Crystal Palace vs. Arsenal, por la Premier League: día, horario, posibles formaciones y dónde ver",
-      "publicacion": "2026-12-26T17:11:55-03:00",
-      "actualizacion": "2026-12-26T17:11:55-03:00",
       "estado_fecha": "publicada en ventana"
     },
     {
@@ -859,14 +871,14 @@
       "titulo": "Nico Paz ahora cotiza en 100 palos: la evolución de su juego y la proyección de un pibe que entusiasma a los hinchas de la Selección",
       "publicacion": "2026-12-25T09:22:27-03:00",
       "actualizacion": "2026-12-25T12:34:16-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "actualizada en ventana"
     },
     {
       "url": "https://www.ole.com.ar/seleccion/seleccion-argentina-brasil-copa-america-nochebuena-navidad_0_lwxvoFAhlb.html",
       "titulo": "La Navidad en la que la Selección fue campeona de la Copa América ante Brasil",
       "publicacion": "2026-12-25T07:00:21-03:00",
       "actualizacion": "2026-12-25T07:00:21-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/poli/faustino-oro-premio-olimpia-dona_0_ma0OVr7NgS.html",
@@ -2161,13 +2173,6 @@
       "titulo": "El fixture de Boca en 2027: primero local contra River, otros clásicos en casa y varios viajes largos en la segunda parte del año",
       "publicacion": "2026-12-22T18:19:30-03:00",
       "actualizacion": "2026-12-22T18:19:30-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/futbol-ascenso/primerac-fixture-afa-primerab-barrancas-interzonales-promocion-formato_0_mHRgKuII8M.html",
-      "titulo": "La Primera C ya tiene fixture: cómo se juega el torneo 2027, los debutantes y los interzonales",
-      "publicacion": "2026-12-22T18:01:21-03:00",
-      "actualizacion": "2026-12-22T18:33:22-03:00",
       "estado_fecha": "anterior, actualización no confirmada"
     }
   ]

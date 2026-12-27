@@ -2,6 +2,8 @@ name: Corte de Olé
 on:
   workflow_dispatch:
   schedule:
+    - cron: '10 9 * * *'
+    - cron: '10 10 * * *'
     - cron: '35 10 * * *'
 permissions:
   contents: write

@@ -1,0 +1,109 @@
+name: Corte de Olé
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '35 10 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: corte-ole
+  cancel-in-progress: false
+jobs:
+  recolectar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests beautifulsoup4 python-dateutil
+      - name: Recoger titulares y fechas
+        shell: bash
+        run: |
+          python - <<'PY'
+          import json, re, time, requests
+          from bs4 import BeautifulSoup
+          from concurrent.futures import ThreadPoolExecutor
+          from datetime import datetime, timedelta
+          from zoneinfo import ZoneInfo
+          from dateutil.parser import isoparse
+          from urllib.parse import urljoin, urlsplit, urlunsplit
+          from pathlib import Path
+          now = datetime.now(ZoneInfo('America/Argentina/Buenos_Aires'))
+          start = now - timedelta(hours=48)
+          base = 'https://www.ole.com.ar/ultimas-noticias'
+          headers = {'User-Agent': 'Mozilla/5.0 (compatible; EditorialResearch/1.0)', 'Accept-Language':'es-AR,es;q=0.9'}
+          records = {}
+          pages = []
+          for i in range(1, 21):
+              url = base if i == 1 else base + '/page/' + str(i)
+              try:
+                  response = requests.get(url, headers=headers, timeout=20)
+                  response.raise_for_status()
+                  soup = BeautifulSoup(response.text, 'html.parser')
+                  before = len(records)
+                  for a in soup.select('a[href]'):
+                      u = urljoin(url, a.get('href', ''))
+                      parts = urlsplit(u)
+                      if parts.hostname not in ('www.ole.com.ar', 'ole.com.ar') or not re.search(r'_0_[A-Za-z0-9]+\.html$', parts.path):
+                          continue
+                      u = urlunsplit(('https', 'www.ole.com.ar', parts.path, '', ''))
+                      title = a.get_text(' ', strip=True)
+                      if len(title) < 18:
+                          parent = a.parent
+                          h = parent.find(['h1','h2','h3']) if parent else None
+                          title = h.get_text(' ', strip=True) if h else ''
+                      if len(title) >= 18:
+                          records.setdefault(u, {'url':u, 'titulo':title})
+                      if len(records) >= 300:
+                          break
+                  pages.append({'url':url, 'status':'ok', 'nuevas':len(records)-before})
+                  if len(records) >= 300 or (i > 1 and len(records) == before):
+                      break
+              except Exception as e:
+                  pages.append({'url':url, 'status':'error', 'error':str(e)[:180]})
+                  break
+          def detail(item):
+              item = dict(item, publicacion=None, actualizacion=None, estado_fecha='sin fecha comprobada')
+              try:
+                  r = requests.get(item['url'], headers=headers, timeout=15)
+                  r.raise_for_status()
+                  doc = BeautifulSoup(r.text, 'html.parser')
+                  def meta(*names):
+                      for n in names:
+                          x = doc.find('meta', attrs={'property': n}) or doc.find('meta', attrs={'name': n})
+                          if x and x.get('content'): return x['content']
+                  def dt(v):
+                      if not v: return None
+                      d = isoparse(v)
+                      return d.astimezone(now.tzinfo) if d.tzinfo else None
+                  p = dt(meta('article:published_time','date','pubdate'))
+                  m = dt(meta('article:modified_time','dateModified','last-modified'))
+                  item['publicacion'] = p.isoformat() if p else None
+                  item['actualizacion'] = m.isoformat() if m else None
+                  if p and start <= p <= now: item['estado_fecha'] = 'publicada en ventana'
+                  elif m and start <= m <= now: item['estado_fecha'] = 'actualizada en ventana'
+                  elif p: item['estado_fecha'] = 'anterior, actualización no confirmada'
+              except Exception as e:
+                  item['error'] = str(e)[:180]
+              return item
+          with ThreadPoolExecutor(max_workers=6) as pool:
+              entries = list(pool.map(detail, records.values()))
+          reasons = ['No se verificó cobertura exhaustiva de la ventana']
+          if len(entries) >= 300: reasons.append('Se alcanzó el límite de 300 notas')
+          if any(p['status'] == 'error' for p in pages): reasons.append('Falló la lectura de una página')
+          if any(not x['publicacion'] for x in entries): reasons.append('Hay notas sin fecha comprobada')
+          output = {'consulta_argentina':now.isoformat(), 'desde_argentina':start.isoformat(), 'hasta_argentina':now.isoformat(), 'cobertura':'parcial', 'motivos':reasons, 'paginas':pages, 'registros':entries}
+          Path('datos').mkdir(exist_ok=True)
+          Path('datos/ole_48h.json').write_text(json.dumps(output,ensure_ascii=False,indent=2),encoding='utf-8')
+          print('Paginas:',len(pages),'Notas:',len(entries),'Cobertura: parcial')
+          if not entries: raise SystemExit('No se recuperaron notas de Olé')
+          PY
+      - name: Publicar corte
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add datos/ole_48h.json
+          git diff --cached --quiet || git commit -m 'Actualizar corte de Olé'
+          git push

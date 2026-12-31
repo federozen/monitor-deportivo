@@ -1,7 +1,7 @@
 {
-  "consulta_argentina": "2026-12-30T12:58:02.199404-03:00",
-  "desde_argentina": "2026-12-28T12:58:02.199404-03:00",
-  "hasta_argentina": "2026-12-30T12:58:02.199404-03:00",
+  "consulta_argentina": "2026-12-31T13:17:35.759156-03:00",
+  "desde_argentina": "2026-12-29T13:17:35.759156-03:00",
+  "hasta_argentina": "2026-12-31T13:17:35.759156-03:00",
   "cobertura": "parcial",
   "motivos": [
     "No se verificó cobertura exhaustiva de la ventana"
@@ -35,12 +35,12 @@
     {
       "url": "https://www.ole.com.ar/ultimas-noticias/page/6",
       "status": "ok",
-      "nuevas": 24
+      "nuevas": 26
     },
     {
       "url": "https://www.ole.com.ar/ultimas-noticias/page/7",
       "status": "ok",
-      "nuevas": 26
+      "nuevas": 25
     },
     {
       "url": "https://www.ole.com.ar/ultimas-noticias/page/8",
@@ -55,7 +55,7 @@
     {
       "url": "https://www.ole.com.ar/ultimas-noticias/page/10",
       "status": "ok",
-      "nuevas": 26
+      "nuevas": 24
     },
     {
       "url": "https://www.ole.com.ar/ultimas-noticias/page/11",
@@ -69,21 +69,343 @@
       "titulo": "El mercado de Boca",
       "publicacion": "2026-12-28T13:51:37-03:00",
       "actualizacion": "2026-12-28T13:51:37-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/river-plate/river-leonardo-ponzio-mercado-pases-tagliafico-medina-montoro-futuro-objetivo_0_nUg11dUT8m.html",
       "titulo": "El mercado de River",
       "publicacion": "2026-12-29T10:50:00-03:00",
       "actualizacion": "2026-12-29T10:53:03-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/racing/racing-enzo-diaz-barros-schelotto_0_naknHgRwMY.html",
       "titulo": "Guillermo asumió en Racing",
       "publicacion": "2026-12-28T12:15:09-03:00",
       "actualizacion": "2026-12-28T17:29:24-03:00",
-      "estado_fecha": "actualizada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
+    },
+    {
+      "url": "https://www.ole.com.ar/river-plate/river-plate-lucas-beltran-opcion-compra-camiseta-retro_0_4BKaH1R5PN.html",
+      "titulo": "Cuánto tiene que pagar River por Lucas Beltrán y el look que sorprendió a los hinchas",
+      "publicacion": "2026-12-31T13:13:24-03:00",
+      "actualizacion": "2026-12-31T13:13:24-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/informacion-general/neymar-arquero-santos-diogenes-muerte-hija-nacimiento-fin-ano_0_t47o6yQWV4.html",
+      "titulo": "El noble gesto de Neymar y su esposa tras la tragedia del arquero de Santos",
+      "publicacion": "2026-12-31T13:01:39-03:00",
+      "actualizacion": "2026-12-31T13:01:39-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/futbol-internacional/america/maximos-goleadores-ligas-sudamerica-representantes-argentinos_0_B1EdwUFk2y.html",
+      "titulo": "Con varios representantes argentinos, cuáles fueron los goleadores de cada liga de Sudamérica",
+      "publicacion": "2026-12-31T12:52:35-03:00",
+      "actualizacion": "2026-12-31T12:52:35-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/futbol-primera/matiasbiscay-huracan-francocristaldo-parquepatricios_0_Nl0txzmDrT.html",
+      "titulo": "Huracán: Biscay cerca de tener a su primer refuerzo",
+      "publicacion": "2026-12-31T12:44:22-03:00",
+      "actualizacion": "2026-12-31T12:44:22-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/futbol-internacional/espana/julianalvarez-rayovallecano-atleticodemadrid-benatsanjose-diegosimeone_0_py3yLKOs1e.html",
+      "titulo": "El tremendo elogio del DT del Rayo Vallecano a Julián Álvarez: \"Es un jugador total\"",
+      "publicacion": "2026-12-31T12:42:29-03:00",
+      "actualizacion": "2026-12-31T12:42:29-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/boca-juniors/boca-campeon-copa-sudamericana-futbolistas-equipo-ano-premios-pais_0_dgju32opCC.html",
+      "titulo": "Los cuatro jugadores de Boca que fueron elegidos en el 11 ideal de Sudamérica en 2026",
+      "publicacion": "2026-12-31T12:32:07-03:00",
+      "actualizacion": "2026-12-31T12:32:07-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/futbol-internacional/america/claudio-spinelli-vasco-da-gama-mirassol-prestamo_0_wmTrWX0njr.html",
+      "titulo": "Es argentino, enfrentó a Boca en la semi de la Sudamericana y tiene nuevo club",
+      "publicacion": "2026-12-31T12:23:02-03:00",
+      "actualizacion": "2026-12-31T12:23:02-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/autos/lando-norris-reconocimiento-especial-campeon-f1-formula-1-miembro-orden-imperio-britanico_0_bpjAAccBVa.html",
+      "titulo": "El reconocimiento que recibió Lando Norris y que considera “casi más especial” que su título de Fórmula 1",
+      "publicacion": "2026-12-31T12:06:19-03:00",
+      "actualizacion": "2026-12-31T12:11:05-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/river-plate/nicolasotamendi-river-seleccion-mundial-benfica_0_ExboamvAIQ.html",
+      "titulo": "El balance de Otamendi: la \"espina\" con la Selección y el sueño en River",
+      "publicacion": "2026-12-31T12:04:04-03:00",
+      "actualizacion": "2026-12-31T12:04:56-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/autos/max-verstappen-hablo-posible-retiro-formula-1_0_Tdm4mtZkcA.html",
+      "titulo": "La confesión de Verstappen sobre por qué pensó en dejar la Fórmula 1: “Era insoportable”",
+      "publicacion": "2026-12-31T11:55:44-03:00",
+      "actualizacion": "2026-12-31T11:55:44-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/copa-argentina/julian-messi-refuerzo-atenas-rio-cuarto-rival-boca-juniors-copa-argentina-2027_0_MuXcxDQynG.html",
+      "titulo": "Messi se sumó a Atenas de Río Cuarto, el próximo rival de Boca en la Copa Argentina",
+      "publicacion": "2026-12-31T11:48:20-03:00",
+      "actualizacion": "2026-12-31T11:48:20-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/boca-juniors/boca-posteo-redes-despedida-ano-historico-leandro-paredes-miguel-merentiel_0_Z8QgmjOT1s.html",
+      "titulo": "\"Parientel\", el apodo con el que bautizaron a la amistad entre Paredes y Merentiel",
+      "publicacion": "2026-12-31T11:39:40-03:00",
+      "actualizacion": "2026-12-31T11:39:40-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/racing/racing-san-lorenzo-cuello_0_3v8n5a4MoG.html",
+      "titulo": "Racing y San Lorenzo avanzan por Alexis Cuello",
+      "publicacion": "2026-12-31T11:39:09-03:00",
+      "actualizacion": "2026-12-31T11:42:33-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/seleccion/seleccion-argentina-video-malvinas-2026-ano-nuevo_0_FmPndlbkty.html",
+      "titulo": "Con referencia a Malvinas incluida: el video que publicó la Selección Argentina para despedir el 2026",
+      "publicacion": "2026-12-31T11:32:27-03:00",
+      "actualizacion": "2026-12-31T11:32:27-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/messi/lionel-messi-vacaciones-entreno-leones-fc-club-familia-jugara-primera-c-rosario_0_Ima1zfDcKH.html",
+      "titulo": "Lionel Messi no frena: se entrenó en Leones FC, el club de su familia que juega en la Primera C",
+      "publicacion": "2026-12-31T11:30:01-03:00",
+      "actualizacion": "2026-12-31T11:30:01-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/independiente-rivadavia/alfredoberti-independienterivadavia-parquegeneralsanmartin-estadiobautistagargantini_0_FLOU7DFZ1Q.html",
+      "titulo": "“Vení a comerte un lomo, Alfredo”: el divertido encuentro entre Berti y un grupo de hinchas de Independiente Rivadavia que se volvió viral",
+      "publicacion": "2026-12-31T11:16:38-03:00",
+      "actualizacion": "2026-12-31T11:16:38-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/river-plate/river-plate-mateo-retegui-mercado-pases-estadisticas-cifras-goles_0_0Wa2IfahYB.html",
+      "titulo": "Los impresionantes números en Arabia de Mateo Retegui, el goleador que busca River",
+      "publicacion": "2026-12-31T11:08:24-03:00",
+      "actualizacion": "2026-12-31T11:08:24-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/opinion/tim-payne-vozinha-davoo-xeneize-scarso_0_AVf48xWo00.html",
+      "titulo": "Payne y circo: un recap del 2026 en las redes",
+      "publicacion": "2026-12-31T11:01:21-03:00",
+      "actualizacion": "2026-12-31T11:01:21-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/futbol-primera/cristiantarragona-union-luisspahn-lanus-mercadodepases_0_OCaRDBohKi.html",
+      "titulo": "La dura respuesta de Tarragona al comunicado de Unión",
+      "publicacion": "2026-12-31T10:59:59-03:00",
+      "actualizacion": "2026-12-31T10:59:59-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/velez/nelson-pugliese-presidente-velez-apunto-contra-empresas-derechos-tv-futbol-argentino-todos-millonarios-menos-clubes-afa_0_bXOfnY40WI.html",
+      "titulo": "Nelson Pugliese, presidente de Vélez, apuntó contra la TV del fútbol argentino: \"Todos son millonarios menos los clubes\"",
+      "publicacion": "2026-12-31T10:50:09-03:00",
+      "actualizacion": "2026-12-31T10:50:09-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/futbol-internacional/premios-rey-america-pais-paredes-ferreira-arruabarrena-scaloni-mejores-argentinos-jugadores-entrenadores-11-ideal-elegidos-top-liga-pais_0_M4JNtdg6iJ.html",
+      "titulo": "Premios El País: Arruabarrena y Scaloni en el podio de DT's, cinco argentinos en el 11 ideal y los top país por país",
+      "publicacion": "2026-12-31T10:37:34-03:00",
+      "actualizacion": "2026-12-31T10:37:34-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/boca-juniors/talleres-boca-embargo-feriajudicial-cristianpavon-mercadodepases-juanromanriquelme-juzgadocivil108-matiasgalarza_0_KRBhSHrQuL.html",
+      "titulo": "Otro round en la Justicia: Talleres, embargado por Boca antes de la feria judicial",
+      "publicacion": "2026-12-31T10:29:17-03:00",
+      "actualizacion": "2026-12-31T10:29:17-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/river-plate/river-velez-nelson-pugliese-bomba-denuncia-botafogo-estafo_0_iWVZVmOz8N.html",
+      "titulo": "El interés de River por Montoro y la bomba de Vélez contra Botafogo: \"Ese club nos estafó\"",
+      "publicacion": "2026-12-31T10:14:26-03:00",
+      "actualizacion": "2026-12-31T10:14:26-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/futbol-internacional/espana/real-madrid-espana-ultima-practica-abierta-lesion-figura-thibaut-courtois_0_HxbEx6lorR.html",
+      "titulo": "Insólito: Real Madrid abrió la práctica al público y una de sus figuras terminó lesionada",
+      "publicacion": "2026-12-31T10:05:41-03:00",
+      "actualizacion": "2026-12-31T10:05:41-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/river-plate/river-plate-fixture-enero-amistosos-inter-miami-messi-penarol-apertura-2027_0_mOxxWha9YY.html",
+      "titulo": "Montevideo, Messi y Córdoba en 16 días: River y un enero 2027 súper intenso",
+      "publicacion": "2026-12-31T09:20:16-03:00",
+      "actualizacion": "2026-12-31T09:26:17-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/futbol-internacional/bombas-fin-ano-mauro-icardi-periodistas-delantero-libre-ofreci-nningun-club-voy-jugar-argentina_0_zryHSDsg13.html",
+      "titulo": "Las bombas de fin de año de Mauro Icardi: “Jamás me ofrecí a ningún club” y “no voy a jugar en Argentina”",
+      "publicacion": "2026-12-31T08:57:12-03:00",
+      "actualizacion": "2026-12-31T08:57:12-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/futbol-primera/matias-pellegrini-despidio-velez-va-atlas-junto-franco-ibarra-rosario-central_0_N9yFZFvuKm.html",
+      "titulo": "Matías Pellegrini se despidió de Vélez: ¿se va al Atlas junto a Franco Ibarra?",
+      "publicacion": "2026-12-30T16:28:33-03:00",
+      "actualizacion": "2026-12-30T16:28:33-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/futbol-internacional/nuevo-companero-messi-ex-san-lorenzo-compro-inter-miami_0_xq9Zc1ZvFk.html",
+      "titulo": "Nuevo compañero para Messi: ¿quién es el ex San Lorenzo que compró el Inter Miami?",
+      "publicacion": "2026-12-30T16:26:20-03:00",
+      "actualizacion": "2026-12-30T16:26:20-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/informacion-general/jay-jay-okocha-salvo-tragedia-nigeria-accidente-avion-nigeria-leyenda-mensaje_0_r20OGjqe30.html",
+      "titulo": "Tragedia en Nigeria: se estrelló el avión en el que tenía que viajar la leyenda Jay Jay Okocha",
+      "publicacion": "2026-12-30T16:12:36-03:00",
+      "actualizacion": "2026-12-30T16:12:36-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/estudiantes/campeon-queda-castro-renovo-estudiantes-2028_0_9kDEp2FTxx.html",
+      "titulo": "Otro campeón que se queda: Alexis Castro renovó con Estudiantes hasta 2028",
+      "publicacion": "2026-12-30T16:10:28-03:00",
+      "actualizacion": "2026-12-30T16:11:07-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/futbol-internacional/gianlucaprestianni-benfica-sportingdelisboa-velezsarsfield-seleccionargentina-lionelscaloni-claudioecheverri-angeldimaria_0_KaiXlRYT6v.html",
+      "titulo": "El regalo especial para Gianluca Prestianni tras brillar en Benfica: un cuadro que une a Vélez y a la Selección",
+      "publicacion": "2026-12-30T15:49:03-03:00",
+      "actualizacion": "2026-12-30T15:49:28-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/futbol-internacional/inglaterra/united-pochettino-gano-sunderland-aleja-zona-descenso_0_wQxs6DLOzs.html",
+      "titulo": "El United de Pochettino le ganó al Sunderland y se aleja de la zona de descenso",
+      "publicacion": "2026-12-30T15:40:45-03:00",
+      "actualizacion": "2026-12-30T18:29:06-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/fuera-de-juego/cora-schumacher-vivien-keszthelyi-etienne-bousquet-cassagne-formula1-automovilismo_0_lGEkonx11W.html",
+      "titulo": "Escándalo en la familia Schumacher: la ex de Ralf tomó una drástica decisión con su hijo y su fortuna",
+      "publicacion": "2026-12-30T15:40:40-03:00",
+      "actualizacion": "2026-12-30T15:40:40-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/informacion-general/diogenes-tragedia-brasil-acto-amor-salvar-hijo_0_mgBatibWhX.html",
+      "titulo": "El crudo relato del agente de Diógenes sobre su muerte: \"Fue un acto de desesperación y amor\"",
+      "publicacion": "2026-12-30T15:31:02-03:00",
+      "actualizacion": "2026-12-30T15:31:02-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/futbol-internacional/lucastrejo-yaninamaranella-aarontrejo-ainhoatrejo-venezuela-caracas-sportmaritimodelaguaira-laguaira_0_H3nb0Fj4JW.html",
+      "titulo": "El desgarrador mensaje de Lucas Trejo a seis meses de perder a su familia: \"Una parte de mi se fue ese día\"",
+      "publicacion": "2026-12-30T15:21:37-03:00",
+      "actualizacion": "2026-12-30T15:21:37-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/boca-juniors/boca-competiciones-proxima-temporada-minimo-maximo-partidos_0_kTxRmlxtDc.html",
+      "titulo": "Con la nueva copa internacional, los diez títulos por los que jugará Boca en 2027",
+      "publicacion": "2026-12-30T15:19:30-03:00",
+      "actualizacion": "2026-12-30T15:19:30-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/tenis/united-cup-tomas-martin-etcheverry-solana-sierra-elise-mertens_0_qBHJ7j8Nz2.html",
+      "titulo": "Argentina pone primera en la United Cup 2027: cuándo juega, contra quiénes y a qué hora",
+      "publicacion": "2026-12-30T15:04:53-03:00",
+      "actualizacion": "2026-12-30T15:04:53-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/futbol-internacional/espana/millonaria-oferta-hilal-cholo-simeone-arabia-atletico-madrid_0_pLxNlOJHuC.html",
+      "titulo": "El equipo de Arabia Saudita que le haría una millonaria oferta al Cholo Simeone para que deje al Atlético de Madrid",
+      "publicacion": "2026-12-30T14:55:11-03:00",
+      "actualizacion": "2026-12-30T14:55:11-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/river-plate/river-plate-lionel-messi-inter-miami-amistoso-monumental-venta-entradas_0_rRIDFZUvKT.html",
+      "titulo": "Furor por ver a River y a Messi en el Monumental: qué sector queda disponible en medio de la preventa",
+      "publicacion": "2026-12-30T14:54:39-03:00",
+      "actualizacion": "2026-12-30T15:01:13-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/futbol-internacional/espana/coudet-primeras-palabras-dt-entrenador-elche-situacion-incomoda-insalvable_0_SvtMeyAXCZ.html",
+      "titulo": "Coudet y sus primeras palabras como DT del Elche: \"La situación es incómoda, pero no es insalvable\"",
+      "publicacion": "2026-12-30T14:49:26-03:00",
+      "actualizacion": "2026-12-30T14:49:26-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/futbol-internacional/mauroicardi-gaziantepfk-muslumozmen-superligaturca-galatasaray_0_7saBArhr7R.html",
+      "titulo": "Le cerraron las puertas: el presidente del Gaziantep FK desmintió un interés por Mauro Icardi",
+      "publicacion": "2026-12-30T14:33:57-03:00",
+      "actualizacion": "2026-12-30T14:33:57-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/boca-juniors/boca-recargado-plan-riquelme-arruabarrena-potenciar-tricampeon_0_FwWsCPKSEf.html",
+      "titulo": "Boca recargado: el plan de Riquelme y Arruabarrena para potenciar al tricampeón en el mercado de pases",
+      "publicacion": "2026-12-30T13:51:36-03:00",
+      "actualizacion": "2026-12-30T13:51:36-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/futbol-primera/refuerzo-exotico-gimnasia-quien-es-dramane-diarra-delantero-africano-mercado-pases-futbol-paraguayo-mali_0_vtxF8O1wdp.html",
+      "titulo": "Refuerzo exótico para Gimnasia: ¿quién es el delantero africano que llega al Lobo?",
+      "publicacion": "2026-12-30T13:37:56-03:00",
+      "actualizacion": "2026-12-30T13:37:56-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/futbol-internacional/inglaterra/mano-pochettino-nombre-united-salida-ayuda-crisis-director-deportivo-freedman_0_z7O44PQRcC.html",
+      "titulo": "Una mano para Pochettino: el nombre que suena para ayudar al Manchester United en su crisis",
+      "publicacion": "2026-12-30T13:36:24-03:00",
+      "actualizacion": "2026-12-30T13:36:24-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/river-plate/river-plate-entrenamiento-driussi-alvaro-montoro-mercado-pases_0_E8IFLkIWPX.html",
+      "titulo": "¿Operativo seducción? Driussi se entrenó con un jugador que busca River y aumentó la expectativa",
+      "publicacion": "2026-12-30T13:20:00-03:00",
+      "actualizacion": "2026-12-30T13:24:15-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/futbol-internacional/cristianoronaldo-advertencia-hijo-cristianojr-futuro-alnassr-hambre_0_Kcmrc3N8q3.html",
+      "titulo": "Cristiano Ronaldo y la advertencia sobre el futuro de su hijo como jugador: \"Vamos a ver si tiene el mismo hambre...\"",
+      "publicacion": "2026-12-30T13:13:19-03:00",
+      "actualizacion": "2026-12-30T13:13:19-03:00",
+      "estado_fecha": "publicada en ventana"
     },
     {
       "url": "https://www.ole.com.ar/futbol-primera/gimnasia-presento-proyecto-remodelacion-estadio-juan-carmelo-zerillo-55000-espectadores-ampliacion-plateas_0_7vuD6D4e5T.html",
@@ -110,7 +432,7 @@
       "url": "https://www.ole.com.ar/boca-juniors/boca-entrenamiento-pibes-tomas-aranda-milton-delgado-lautaro-di-lollo_0_nzOIxPtARD.html",
       "titulo": "Boca no descansa: los titulares que ya se entrenan por su cuenta antes de la pretemporada",
       "publicacion": "2026-12-30T12:21:38-03:00",
-      "actualizacion": "2026-12-30T12:25:16-03:00",
+      "actualizacion": "2026-12-30T14:34:29-03:00",
       "estado_fecha": "publicada en ventana"
     },
     {
@@ -131,7 +453,7 @@
       "url": "https://www.ole.com.ar/independiente/faustovera-independiente-interesa-river-damianalbil-buen-jugador-mercadodepases_0_8bg0lPnnoI.html",
       "titulo": "El futbolista que no seguirá en River e interesa en Independiente: \"Es un muy buen jugador\"",
       "publicacion": "2026-12-30T12:09:20-03:00",
-      "actualizacion": "2026-12-30T12:16:09-03:00",
+      "actualizacion": "2026-12-30T12:37:39-03:00",
       "estado_fecha": "publicada en ventana"
     },
     {
@@ -173,7 +495,7 @@
       "url": "https://www.ole.com.ar/informacion-general/futbol-luto-mensajes-despedida-muerte-diogenes-vinicius-santos-palmeiras-domingues-real-madrid-inter-milan_0_8ebVPlnXMJ.html",
       "titulo": "El fútbol de luto: los mensajes de despedida a Diógenes Vinícius, el arquero del Santos",
       "publicacion": "2026-12-30T11:10:46-03:00",
-      "actualizacion": "2026-12-30T12:32:11-03:00",
+      "actualizacion": "2026-12-30T16:27:37-03:00",
       "estado_fecha": "publicada en ventana"
     },
     {
@@ -250,7 +572,7 @@
       "url": "https://www.ole.com.ar/river-plate/river-vivo-mercado-pases-noticias-ultimo-momento-miercoles-30-diciembre_0_jHz9QuLPhV.html",
       "titulo": "River, hoy EN VIVO: Montoro, más del mercado de pases y todas las noticias del miércoles 30 de diciembre",
       "publicacion": "2026-12-30T09:25:29-03:00",
-      "actualizacion": "2026-12-30T12:39:19-03:00",
+      "actualizacion": "2026-12-30T16:13:12-03:00",
       "estado_fecha": "publicada en ventana"
     },
     {
@@ -265,6 +587,279 @@
       "titulo": "La Cámara de Casación confirmó los procesamientos de Tapia y Toviggino por la causa de evasión de impuestos en la AFA",
       "publicacion": "2026-12-30T08:54:06-03:00",
       "actualizacion": "2026-12-30T08:54:06-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/futbol-primera/ignacio-malcorra-luis-spahn-union-nestor-grindetti-volvi-pedo_0_oRNjvlN1Wg.html",
+      "titulo": "Malcorra apuntó contra Spahn tras su salida de Unión: \"Qué al pedo volví...\"",
+      "publicacion": "2026-12-30T08:49:56-03:00",
+      "actualizacion": "2026-12-30T08:49:56-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/aldosivi/aldosivi-javier-sanguinetti-primera-nacional-ascenso-descenso_0_lH4HHy98Un.html",
+      "titulo": "Sanguinetti y el operativo retorno en Aldosivi: \"Hoy el equipo no tiene jugadores\"",
+      "publicacion": "2026-12-30T07:01:33-03:00",
+      "actualizacion": "2026-12-30T07:01:33-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/agenda-deportiva/partidos-hoy-miercoles-30-diciembre-2026-premier-league-vivo-tv_0_SLTSHk3vMS.html",
+      "titulo": "Cierre de año a puro fútbol: los partidazos de Premier League de este miércoles 30 de diciembre",
+      "publicacion": "2026-12-30T06:01:31-03:00",
+      "actualizacion": "2026-12-30T06:01:31-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/informacion-general/santos-brasil-diogenes-vinicius-arquero-accidente-barco-lancha-noticias-desaparicion-historia-hijo-madre_0_U7ja9jzbUw.html",
+      "titulo": "La historia de Diógenes Vinícius, el arquero de Santos que falleció tras un accidente en lancha en Buzios",
+      "publicacion": "2026-12-29T23:07:54-03:00",
+      "actualizacion": "2026-12-30T10:11:16-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/river-plate/river-borrados-cantilo-container-semestre-minutos-titulos-campeon_0_nbtPKZ2ioZ.html",
+      "titulo": "El semestre de los 14 borrados de River: los que salieron campeones, los que jugaron poco y el que vuelve ahora",
+      "publicacion": "2026-12-29T23:07:25-03:00",
+      "actualizacion": "2026-12-29T23:07:25-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/informacion-general/mensaje-neymar-desaparicion-arquero-santos_0_SRVCGi08F9.html",
+      "titulo": "El mensaje de Neymar tras la desaparición del arquero de Santos: \"¡Aparecé hermano!\"",
+      "publicacion": "2026-12-29T23:05:54-03:00",
+      "actualizacion": "2026-12-29T23:13:12-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/futbol-internacional/america/aldosivi-necaxa-venta-martin-garcia-presentacion-oficial_0_EkfAUOOGC7.html",
+      "titulo": "De descender con Aldosivi al fútbol mexicano: Martín García jugará en Necaxa",
+      "publicacion": "2026-12-29T22:12:57-03:00",
+      "actualizacion": "2026-12-29T22:12:57-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/river-plate/river-otamendi-vacaciones-playa-fotos_0_OvPCWevnj5.html",
+      "titulo": "El descanso del General: Otamendi disfruta de sus vacaciones en la playa",
+      "publicacion": "2026-12-29T21:15:36-03:00",
+      "actualizacion": "2026-12-29T21:15:36-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/informacion-general/santos-arquero-diogenes-vinicius-accidente-lancha-barco_0_uDGh7lX0t9.html",
+      "titulo": "El arquero de Santos desapareció tras un accidente en lancha: la intensa búsqueda y el comunicado del club",
+      "publicacion": "2026-12-29T21:14:31-03:00",
+      "actualizacion": "2026-12-29T23:12:13-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/river-plate/river-galarza-fonda-cerro-porteno-quiere_0_gcsN8ptE0G.html",
+      "titulo": "El club que tiene en el radar a Galarza Fonda",
+      "publicacion": "2026-12-29T20:50:46-03:00",
+      "actualizacion": "2026-12-29T20:50:46-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/estudiantes/estudiantes-salidas-bajas-benedetti-arzamendia-pincha-mansilla_0_yiO8BmkYGQ.html",
+      "titulo": "Éxodo en Estudiantes tras la final de la Libertadores: qué jugadores podrían salir",
+      "publicacion": "2026-12-29T20:46:38-03:00",
+      "actualizacion": "2026-12-30T14:43:57-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/futbol-internacional/maresca-elogios-rulli-debut-valla-invicta_0_70uclFDfga.html",
+      "titulo": "El elogio de Maresca a Rulli por su debut con valla invicta en la Premier League: \"Confiamos en  él...\"",
+      "publicacion": "2026-12-29T20:42:05-03:00",
+      "actualizacion": "2026-12-29T20:42:05-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/godoy-cruz/rol-clave-messi-llevarse-goleador-futbol-argentino_0_fWXKRVxUtG.html",
+      "titulo": "El rol clave de Messi para llevarse al goleador del fútbol argentino: \"Literalmente lo llamó\"",
+      "publicacion": "2026-12-29T20:26:04-03:00",
+      "actualizacion": "2026-12-29T20:26:04-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/futbol-internacional/sudamericana/matiascatalan-talleresdecordobachile-refuerzo-colocolo_0_491LLKjSH6.html",
+      "titulo": "El histórico que se fue de Talleres: Matías Catalán, nuevo jugador de Colo Colo de Chile",
+      "publicacion": "2026-12-29T19:47:17-03:00",
+      "actualizacion": "2026-12-29T19:47:17-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/futbol-internacional/video-golazo-taty-castellanos-triunfo-west-ham-southampton_0_UIY3X8Y5Uq.html",
+      "titulo": "Video: el golazo de Taty Castellanos en el triunfo de West Ham ante Southampton",
+      "publicacion": "2026-12-29T19:27:05-03:00",
+      "actualizacion": "2026-12-29T19:28:41-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/boca-juniors/mateodelblanco-boca-anderherrera-lautaroblanco-racingdeestrasburgo-uniondesantafe-juanromanriquelme-realzaragoza-rodolfoarruabarrena-valentinbarco-malcombraida-davoxeneize-lateralizquierdo-xeneize_0_NrDHxpfayO.html",
+      "titulo": "El inesperado respaldo de Ander Herrera para uno de los refuerzos que quiere Boca",
+      "publicacion": "2026-12-29T19:25:21-03:00",
+      "actualizacion": "2026-12-29T19:25:21-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/independiente/gustavoalvarez-independiente-sergioaguero-lucianonakis_0_cN8W6TKfdM.html",
+      "titulo": "El puesto a reforzar que es prioridad en Independiente",
+      "publicacion": "2026-12-29T19:22:33-03:00",
+      "actualizacion": "2026-12-29T19:22:33-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/opinion/boca-river2026-libertadores_0_6MBH60HHCp.html",
+      "titulo": "Boca o River: ¿quién tuvo mejor año?",
+      "publicacion": "2026-12-29T19:21:17-03:00",
+      "actualizacion": "2026-12-29T22:21:36-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/futbol-internacional/america/leandro-stillitano-director-tecnico-deportes-temuco-chile-independiente-mascherano_0_xX2dfoWAGy.html",
+      "titulo": "Fue ayudante de campo de Mascherano, dirigió al Rojo y ahora afrontará un nuevo desafío en Chile",
+      "publicacion": "2026-12-29T19:16:07-03:00",
+      "actualizacion": "2026-12-29T19:16:07-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/futbol-internacional/benfica-sporting-lisboa-clasico-portugal-prestianni-echeverri-gol_0_7djP6YLvUT.html",
+      "titulo": "Locura argentina en el clásico de Portugal: Echeverri y Prestianni le dieron el triunfo al Benfica",
+      "publicacion": "2026-12-29T19:05:10-03:00",
+      "actualizacion": "2026-12-29T19:51:53-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/newells-old-boys/newells-facundoguch-lucaregiardo-jeronimogomezmattar-futbolargentino-ligaprofesional-sub20-semillero-inferiores-juveniles-lepra-minutosjugados_0_9WjisjUuBw.html",
+      "titulo": "Newell's y sus pibes: tres juveniles en el ranking de más minutos jugados en el fútbol argentino",
+      "publicacion": "2026-12-29T18:52:19-03:00",
+      "actualizacion": "2026-12-29T18:53:56-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/futbol-primera/lanus-dylanaquino-boca-alanlescano-argentinosjuniors-ezequielzeballos-mikelamondarain-estudiantes-union-joaquinfreitas-velez-mahercarrizo-godoycruz-mateodelblanco-river-santinoandino_0_dFNJHyEOYd.html",
+      "titulo": "Las joyas que perdió el futbol argentino en 2026",
+      "publicacion": "2026-12-29T18:48:09-03:00",
+      "actualizacion": "2026-12-29T18:48:09-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/futbol-internacional/america/raphinha-tatuaje-taia-brasil-cumpleanos-barcelona-homenaje-redessociales_0_lbF8tN4CIK.html",
+      "titulo": "Locura por amor: el impactante tatuaje de Raphinha dedicado a su mujer",
+      "publicacion": "2026-12-29T18:43:27-03:00",
+      "actualizacion": "2026-12-29T18:43:27-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/river-plate/river-paradela-nacho-fernandez-entrevista-dijo-hablo_0_cym9vrVpni.html",
+      "titulo": "Paradela contó por qué no pudo triunfar en River: \"Eso me jugó en contra\"",
+      "publicacion": "2026-12-29T18:40:40-03:00",
+      "actualizacion": "2026-12-29T18:40:40-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/futbol-internacional/anos-muerte-pele-homenajes-santos-seleccion-brasilena_0_PQ18o29GQW.html",
+      "titulo": "Se cumplieron cuatro años de la muerte de Pelé: los homenajes de Santos y la selección brasileña",
+      "publicacion": "2026-12-29T18:34:57-03:00",
+      "actualizacion": "2026-12-29T18:34:57-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/futbol-internacional/somalia-video-disparos-muerto-futbol-invasion-campo-juego-policia-patrullero_0_RtuWQ8rDYe.html",
+      "titulo": "Caos en Somalia: disparos entre hinchas, un muerto en el campo de juego y partido suspendido",
+      "publicacion": "2026-12-29T18:14:18-03:00",
+      "actualizacion": "2026-12-29T18:14:18-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/boca-juniors/alvaromontero-boca-colombia-copasudamericana-laguajira-copaargentina-tablaanual-rodolfoarruabarrena-sanjuandelcesar-barranquilla-asambleadepartamental-atleticomineiro-defensayjusticia-platense-imbatibilidad-velez_0_OwlmQPlDnC.html",
+      "titulo": "La muralla colombiana: así son las vacaciones de Álvaro Montero en su país",
+      "publicacion": "2026-12-29T18:06:18-03:00",
+      "actualizacion": "2026-12-29T18:06:18-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/autos/pilotos-van-odiarme-medidas-implementar-presidente-fia-f1-formula-1-ben-sulayem_0_t0klnHa2Wq.html",
+      "titulo": "\"Los pilotos van a odiarme\": las medidas que quiere implementar el presidente de la FIA en la F1",
+      "publicacion": "2026-12-29T18:00:44-03:00",
+      "actualizacion": "2026-12-29T18:00:44-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/river-plate/river-stefano-di-carlo-posteo-twitter-balance-ano-proyeccion_0_5amp7WCMyP.html",
+      "titulo": "Los anuncios de Di Carlo y su balance del 2026 de River: más obras, Longoria y cómo serán los mercados",
+      "publicacion": "2026-12-29T17:45:39-03:00",
+      "actualizacion": "2026-12-29T17:45:39-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/racing/racing-enzo-diaz-sanpablo_0_IlK5zFBNSk.html",
+      "titulo": "Racing ya tiene todo cerrado por su primer refuerzo: ¿cuándo lo recibe Barros Schelotto?",
+      "publicacion": "2026-12-29T17:43:02-03:00",
+      "actualizacion": "2026-12-29T17:43:02-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/futbol-internacional/america/neymar-padre-quinta-vez-mariah-tercera-hija-bruna-biancardi_0_m9lOLAOvLN.html",
+      "titulo": "Neymar fue padre por quinta vez: nació Mariah, su tercera hija con Bruna Biancardi",
+      "publicacion": "2026-12-29T17:41:49-03:00",
+      "actualizacion": "2026-12-29T17:41:49-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/futbol-internacional/america/tajante-respuesta-chile-manuel-pellegrini-desmintio-oferta-postergo-decision_0_8l2lv7uFEJ.html",
+      "titulo": "La tajante respuesta de la Federación de Chile a los rumores que acercaban a Manuel Pellegrini",
+      "publicacion": "2026-12-29T17:39:41-03:00",
+      "actualizacion": "2026-12-29T17:53:17-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/tenis/novak-djokovic-lorenzo-musetti-lolo-six-kings-slam-horario-transmision-final-millones_0_Kn1zHR0ehV.html",
+      "titulo": "Novak Djokovic vs. Lorenzo Musetti por la final del Six Kings Slam: a qué hora juegan y cómo ver en vivo",
+      "publicacion": "2026-12-29T17:39:31-03:00",
+      "actualizacion": "2026-12-29T17:39:31-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/fuera-de-juego/estadosunidos-cuba-donaldtrump-hectorbellerin-cristianoronaldo-ericcantona-stevekerr-borjaiglesias_0_xjuZ5z7ajM.html",
+      "titulo": "Cristiano Ronaldo, Éric Cantona y otros deportistas mostraron su descontento por los ataques de Estados Unidos a Cuba",
+      "publicacion": "2026-12-29T17:26:53-03:00",
+      "actualizacion": "2026-12-29T17:26:53-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/futbol-primera/ultima-reunion-ano-predio-afa-lionel-andres-messi-tapia-toviggino-clubes-derechos-televisivos_0_ItBiMs6LA1.html",
+      "titulo": "Última reunión del año de clubes de Primera en el predio de la AFA: qué temas se trataron y quiénes estuvieron presentes",
+      "publicacion": "2026-12-29T17:20:11-03:00",
+      "actualizacion": "2026-12-29T19:39:33-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/boca-juniors/jugara-nueva-copa-internacional-boca-protagonista-primera-edicion_0_GKdcWjqffg.html",
+      "titulo": "Cómo se jugará la nueva copa internacional que tendrá a Boca en su primera edición",
+      "publicacion": "2026-12-29T17:09:02-03:00",
+      "actualizacion": "2026-12-29T17:09:02-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/futbol-internacional/video-impactante-recibimiento-benfica-sporting-clasico-lisboa_0_kv0fsViFSZ.html",
+      "titulo": "Video: el impactante recibimiento de los hinchas del Benfica antes del clásico contra Sporting Lisboa",
+      "publicacion": "2026-12-29T17:08:14-03:00",
+      "actualizacion": "2026-12-29T17:08:14-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/independiente/independiente-pretemporada-ivanmarcone-santiagomontiel_0_YDXIevgno5.html",
+      "titulo": "Quiénes son los 36 jugadores que trabajan en Independiente y la ausencia sensible",
+      "publicacion": "2026-12-29T17:05:55-03:00",
+      "actualizacion": "2026-12-29T17:05:55-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
+      "url": "https://www.ole.com.ar/san-lorenzo/san-lorenzo-acuerdo-nacho-piatti-culotta-riesgo-deuda-pago_0_Sfwe43RlJT.html",
+      "titulo": "Alerta en San Lorenzo por Nacho Piatti: el acuerdo puede caerse",
+      "publicacion": "2026-12-29T17:04:25-03:00",
+      "actualizacion": "2026-12-29T17:12:42-03:00",
       "estado_fecha": "publicada en ventana"
     },
     {
@@ -387,6 +982,13 @@
       "estado_fecha": "publicada en ventana"
     },
     {
+      "url": "https://www.ole.com.ar/mundial/blatter-realmadrid-fifa-mundial2030-santiagobernabeu-marruecos_0_M6OiJYtzfD.html",
+      "titulo": "Blatter acusó al Real Madrid de chantajear a la FIFA por la final del Mundial 2030: Marruecos avanza sin condiciones",
+      "publicacion": "2026-12-29T14:54:00-03:00",
+      "actualizacion": "2026-12-30T00:09:19-03:00",
+      "estado_fecha": "publicada en ventana"
+    },
+    {
       "url": "https://www.ole.com.ar/river-plate/river-plate-penarol-centenario-amistoso-enero_0_15kbCr49Py.html",
       "titulo": "Oficial: día y estadio para el amistoso entre River y Peñarol",
       "publicacion": "2026-12-29T14:48:42-03:00",
@@ -433,672 +1035,679 @@
       "titulo": "La firme intención de Blondel antes de volver de su préstamo: \"Sólo piensa en Boca...\"",
       "publicacion": "2026-12-29T13:09:14-03:00",
       "actualizacion": "2026-12-29T13:09:14-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/river-plate/river-plate-fotos-2026-contraste-cambios-plantel-llegaron_0_CtIqfkYwdC.html",
       "titulo": "El tremendo contraste entre la primera y la última foto de River en el año",
       "publicacion": "2026-12-29T13:03:51-03:00",
       "actualizacion": "2026-12-29T13:06:12-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/futbol-internacional/america/clarence-seedorf-corinthians-denunca-racismo-falta-oportunidades-futbol-batalla-blancos-impedir-negros-entreren_0_XV3ajQxFKD.html",
       "titulo": "La fuerte denuncia de Seedorf por el racismo en el fútbol: \"Mientras los blancos no se hagan suya esta batalla, no llegaremos lejos\"",
       "publicacion": "2026-12-29T12:57:27-03:00",
       "actualizacion": "2026-12-29T12:57:27-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/rosario-central/angeldimaria-alejandroficcadenti-newells-rosariocentral_0_r3FX7Rt9Na.html",
       "titulo": "Amenazas contra Ángel Di María: condenaron a diez años de prisión al instigador",
       "publicacion": "2026-12-29T12:56:28-03:00",
       "actualizacion": "2026-12-29T12:56:28-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/futbol-primera/nelson-vivas-tigre-renueva-contrato-joaquin-laso_0_buVzj6hCu7.html",
       "titulo": "Una buena para Nelson Vivas: Tigre se aseguró la continuidad de su capitán",
       "publicacion": "2026-12-29T12:51:39-03:00",
       "actualizacion": "2026-12-29T12:51:39-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/boca-juniors/boca-declaraciones-entrenador-atenas-rio-cuarto-billalva-copa-argentina_0_zOjQL7NQzw.html",
       "titulo": "El entrenador de Atenas y el duelo ante Boca: \"Es el partido más importante de mi carrera\"",
       "publicacion": "2026-12-29T12:39:21-03:00",
       "actualizacion": "2026-12-29T12:39:21-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/futbol-internacional/espana/atletico-madrid-recupera-julian-alvarez-vuelve-arranque-rayo-vallecano-cholo-simeone_0_09RwxDQm3r.html",
       "titulo": "El Atlético de Madrid recupera a Julián Álvarez: ¿vuelve de arranque ante el Rayo Vallecano?",
       "publicacion": "2026-12-29T12:35:36-03:00",
       "actualizacion": "2026-12-29T12:35:36-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/futbol-internacional/fifa-endurece-reglamento-podra-multar-jugadores-fuercen-salida-equipo_0_U1JwJ0HGki.html",
       "titulo": "La FIFA endurece su reglamento y podrá multar a los jugadores que fuercen su salida",
       "publicacion": "2026-12-29T12:34:03-03:00",
       "actualizacion": "2026-12-29T12:34:03-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/racing/racing-prestamos-guillermo-barros-schelotto_0_Y1YyICk7KA.html",
       "titulo": "Los jugadores de Racing que vuelven de préstamos y sobre quiénes Barros Schelotto pondrá especial atención",
       "publicacion": "2026-12-29T12:33:58-03:00",
-      "actualizacion": "2026-12-29T12:43:29-03:00",
-      "estado_fecha": "publicada en ventana"
+      "actualizacion": "2026-12-29T12:56:35-03:00",
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/informacion-general/guillermo-coppola-confirmo-internacion-sanatorio-infeccion-pierna-afecto-corazon-pulmones_0_UCV9kjlCqP.html",
       "titulo": "Guillermo Coppola habló desde el sanatorio: \"Creemos que ya pasó lo peor\"",
       "publicacion": "2026-12-29T12:20:26-03:00",
       "actualizacion": "2026-12-29T12:20:26-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/futbol-internacional/inglaterra/pochettino-preocupacion-manchester-united-quiero-mirar-tabla-dijo_0_ydJ6cmGOdA.html",
       "titulo": "Pochettino, sobre la situación del Manchester United: \"No quiero ni mirar la tabla\"",
       "publicacion": "2026-12-29T12:16:19-03:00",
       "actualizacion": "2026-12-29T12:16:19-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/futbol-internacional/piero-propuesta-futbol-jugadores_0_YsNujSrhA0.html",
       "titulo": "La propuesta de Del Piero para que el fútbol sea más atractivo: 10 contra 10",
       "publicacion": "2026-12-29T12:07:29-03:00",
       "actualizacion": "2026-12-29T12:07:29-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/futbol-internacional/inglaterra/joven-argentino-titular-primera-vez-premier-league-julio-soler-bournemouth_0_9xsVmTIQZj.html",
       "titulo": "El argentino que será titular por primera vez en Premier League",
       "publicacion": "2026-12-29T12:02:35-03:00",
       "actualizacion": "2026-12-29T12:02:35-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/river-plate/river-acuna-hinchas-camiseta-playa-ponzio-pretemporada_0_aRdcfkbmMG.html",
       "titulo": "Fútbol, Huevo y River: el gesto viral de Acuña en un cierre de 2026 con nivel top",
       "publicacion": "2026-12-29T11:54:00-03:00",
       "actualizacion": "2026-12-29T12:15:30-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/instituto/instituto-cordoba-arranco-obras-estadio-jugar-local-copa-sudamericana-remodelacion-requisitos-conmebol_0_Zc1teLTOUP.html",
       "titulo": "Instituto arrancó las obras para recibir la Copa Sudamericana en su estadio",
       "publicacion": "2026-12-29T11:38:07-03:00",
       "actualizacion": "2026-12-29T11:38:07-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/gimnasia-y-esgrima/lille-gimnasia-ignacio-miramon-pase_0_bQspGWHaqY.html",
       "titulo": "Volvió a Europa sin certezas: Ignacio Miramón dejó Gimnasia para regresar al Lille",
       "publicacion": "2026-12-29T11:31:12-03:00",
       "actualizacion": "2026-12-29T11:31:12-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/boca-juniors/boca-oficial-salida-juvenil-camilo-rey-domenech-universidad-chile-fernando-gago_0_EufdmCBCev.html",
       "titulo": "El jugador de Boca que fue variante para el Vasco y jugará en Chile en el 2027",
       "publicacion": "2026-12-29T11:24:16-03:00",
       "actualizacion": "2026-12-29T11:24:16-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/futbol-internacional/italia/promesa-barcelona-volvio-entrenar-despues-anos-gerard-deulofeu_0_wYiMrf0XWi.html",
       "titulo": "Fue promesa en el Barcelona de Messi y volvió a entrenar tras casi cuatro años lesionado",
       "publicacion": "2026-12-29T11:10:56-03:00",
       "actualizacion": "2026-12-29T11:10:56-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/autos/francocolapinto-pierregasly-formula1-alpine-maxverstappen-kimiantonelli_0_ZBOXryoUy0.html",
       "titulo": "Con Gasly en el Top 10, pero sin Colapinto: los jefes de equipo de la Fórmula 1 eligieron a los mejores pilotos del 2026",
       "publicacion": "2026-12-29T11:07:26-03:00",
       "actualizacion": "2026-12-29T11:07:26-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/futbol-internacional/espana/insolito-premio-recibir-equipo-ascenso-avanza-cuartos-copa-rey-espana-antequera-estadio-octavos-final-real-sociedad_0_VtgijHFY2U.html",
       "titulo": "El insólito premio que podría recibir un equipo del ascenso si avanza a cuartos de final en la Copa del Rey",
       "publicacion": "2026-12-29T11:04:19-03:00",
       "actualizacion": "2026-12-29T11:04:19-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/futbol-internacional/sebastian-gallego-mendez-primera-experiencia-entrenador-europa-iraklis-tesalonica-grecia-contrato_0_GBKjUQm4GD.html",
       "titulo": "El Gallego Méndez tendrá su primera experiencia como entrenador en Europa",
       "publicacion": "2026-12-29T10:50:59-03:00",
       "actualizacion": "2026-12-29T10:50:59-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/boca-juniors/miguelmerentiel-boca-marcelotejera-mexico-juanromanriquelme-tigres-renovacion-rodrigobattaglia-delantero-ennervalencia-adambareiro_0_sbgLBh1VYC.html",
       "titulo": "El dilema Merentiel: por qué Boca no aceptó venderlo y todavía no negocia su renovación",
       "publicacion": "2026-12-29T10:42:05-03:00",
       "actualizacion": "2026-12-29T10:42:05-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/river-plate/river-juan-cruz-meza-vacaciones-iglesia-corrientes_0_jgsbv9nhBo.html",
       "titulo": "El joven campeón con River que sorprendió con una visita especial: \"Vine a pedir...\"",
       "publicacion": "2026-12-29T10:35:30-03:00",
       "actualizacion": "2026-12-29T11:57:37-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/futbol-internacional/italia/napoli-quieren-franco-mastantuono-medio-incertidumbre-fiorentina-real-madrid-fin-prestamo_0_BLfhUNKvpY.html",
       "titulo": "Napoli y Como quieren a Franco Mastantuono si no sigue en Fiorentina",
       "publicacion": "2026-12-29T10:20:42-03:00",
       "actualizacion": "2026-12-29T10:20:42-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
+    },
+    {
+      "url": "https://www.ole.com.ar/mundial/mundial2030-marruecos-cristinacubero-aipsafrica-elchiringuitodejugones_0_oi7GaB9tEX.html",
+      "titulo": "La prensa deportiva africana salió en defensa de Marruecos por la final del Mundial 2030",
+      "publicacion": "2026-12-29T10:11:00-03:00",
+      "actualizacion": "2026-12-30T00:16:52-03:00",
+      "estado_fecha": "actualizada en ventana"
     },
     {
       "url": "https://www.ole.com.ar/seleccion/papu-gomez-nico-paz-lionel-messi_0_IfpjQcX4K8.html",
       "titulo": "Papu Gómez: \"Nico Paz es el futuro de la Selección\" y \"poco probable ver a otro como Messi\"",
       "publicacion": "2026-12-29T10:06:03-03:00",
       "actualizacion": "2026-12-29T10:06:03-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/futbol-internacional/america/maximiliano-gonzalez-lanus-interes-nacional-penarol-mauricio-pellegrino_0_HsWDOc6OFf.html",
       "titulo": "Fue elegido como mejor volante, lo quieren Nacional y Peñarol y su futuro está en manos de Lanús",
       "publicacion": "2026-12-29T09:54:53-03:00",
       "actualizacion": "2026-12-29T09:54:53-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/futbol-internacional/america/confesion-claiudio-bichi-borghi-arrepiente-dirigir-seleccion-chile-reemplazo-marcelo-bielsa_0_ZMWeBPANzj.html",
       "titulo": "La confesión de Bichi Borghi: se arrepintió de haber reemplazado a Marcelo Bielsa en la selección de Chile",
       "publicacion": "2026-12-29T09:54:06-03:00",
       "actualizacion": "2026-12-29T09:54:06-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/boca-juniors/boca-vacaciones-final-ano-mercado-pases-fichajes-refuerzos-ventas-bajas_0_8bl3Aokjvt.html",
       "titulo": "Boca EN VIVO: los refuerzos, las bajas, últimos días de vacaciones y más de este martes 29 de diciembre",
       "publicacion": "2026-12-29T09:47:57-03:00",
       "actualizacion": "2026-12-29T12:50:05-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/river-plate/river-vivo-martes-29-diciembre-mercado-pases-ultimo-momento-noticias_0_kGtSEjCBrO.html",
       "titulo": "River, hoy EN VIVO: lo último del mercado de pases y más noticias del martes 29 de diciembre",
       "publicacion": "2026-12-29T09:24:52-03:00",
       "actualizacion": "2026-12-30T09:21:28-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "actualizada en ventana"
     },
     {
       "url": "https://www.ole.com.ar/futbol-primera/deportivo-madryn-presenta-segundo-refuerzo-primera-division_0_dgcweefEGP.html",
       "titulo": "Jugó en Central, Huracán y Barracas y es el segundo refuerzo de Madryn para el histórico debut en Primera",
       "publicacion": "2026-12-29T09:15:18-03:00",
       "actualizacion": "2026-12-29T09:15:18-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/futbol-internacional/america/brasileirao-podria-cambiar-nombre-medio-reestructuracion-cbf-crisis-divisiones_0_MRmijnudiT.html",
       "titulo": "El Brasileirao cambiará de nombre en medio de una reestructuración de la CBF",
       "publicacion": "2026-12-29T09:09:53-03:00",
       "actualizacion": "2026-12-29T09:09:53-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/seleccion/lautaro-martinez-inglaterra-argentina-mundial-gol_0_mxlawhwoyt.html",
       "titulo": "Lautaro: \"Mi gol a Inglaterra será recordado como los de Diego en el 86\"",
       "publicacion": "2026-12-29T09:00:10-03:00",
       "actualizacion": "2026-12-29T09:00:10-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/futbol-internacional/psg-barcelona-laligafcfutures-bagayoko-destinykosiso_0_kb83txq5r2.html",
       "titulo": "Escándalo en un torneo Sub 12: el PSG eliminó al Barcelona y el final terminó con un bochornoso cruce",
       "publicacion": "2026-12-29T08:47:04-03:00",
       "actualizacion": "2026-12-29T08:47:04-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/informacion-general/michael-schumacher-corinna-esposa-accidente-recuerdo_0_ACu6drvhFt.html",
       "titulo": "La esposa de Schumacher rompió el silencio a 13 años del accidente: \"Lo extraño todos los días\"",
       "publicacion": "2026-12-29T08:41:38-03:00",
       "actualizacion": "2026-12-29T08:41:38-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/opinion/opinion-francotirador-deportivo-madryn-lanus-idea-jugar-partidos-local-visitantes_0_FA9xwt7DVf.html",
       "titulo": "Hay que poblar la Patagonia (y La Fortaleza): el Sur, las finanzas y los visitantes",
       "publicacion": "2026-12-29T07:32:12-03:00",
       "actualizacion": "2026-12-29T07:32:12-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/autos/dakar-rally-jeremias-gonzales-ferioli-entrenamiento-vuelta-onboard_0_CrnT6bFK0p.html",
       "titulo": "El Dakar desde adentro: Jeremías González Ferioli llevó a Olé a girar en su UTV",
       "publicacion": "2026-12-29T06:11:39-03:00",
       "actualizacion": "2026-12-29T06:11:39-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/agenda-deportiva/partidos-hoy-martes-29-diciembre-horario-ver-futbol-vivo-tv-online_0_Bua4m48BIN.html",
       "titulo": "Partidos de hoy, martes 29 de diciembre: agenda, horario y por dónde ver fútbol EN VIVO",
       "publicacion": "2026-12-29T06:01:16-03:00",
       "actualizacion": "2026-12-29T06:01:16-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/velez/velez-gustavo-quinteros-pretemporada_0_q5IlkZN6mD.html",
       "titulo": "El nuevo Vélez de Quinteros: las claves del segundo ciclo",
       "publicacion": "2026-12-28T23:01:40-03:00",
       "actualizacion": "2026-12-28T23:01:40-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/informacion-general/guillermo-coppola-internador-urgencia-paso-salud-infeccion_0_dVUVOm00or.html",
       "titulo": "Guillermo Coppola fue internado de urgencia: ¿qué le pasó?",
       "publicacion": "2026-12-28T22:49:06-03:00",
       "actualizacion": "2026-12-28T23:32:03-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/river-plate/river-nicolastagliafico-olympiquedelyon_0_RuIQXG35np.html",
       "titulo": "En qué anda Tagliafico mientras River negocia para sumarlo como refuerzo en 2027",
       "publicacion": "2026-12-28T22:26:51-03:00",
       "actualizacion": "2026-12-28T22:26:51-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/river-plate/river-litoral-fundacion-apoyo-campana_0_9AOufuEICW.html",
       "titulo": "El apoyo de River ante las inundaciones en el litoral",
       "publicacion": "2026-12-28T21:55:15-03:00",
       "actualizacion": "2026-12-28T21:55:15-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/messi/lionel-messi-vacaciones-foto-mate-relax-rosario-vuelve-entrenar-inter-miami_0_ueAYDT5jcR.html",
       "titulo": "Lionel Messi, de mate y relax en Rosario: ¿cuándo vuelve a entrenar con Inter Miami?",
       "publicacion": "2026-12-28T21:40:38-03:00",
       "actualizacion": "2026-12-28T21:40:38-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/autos/formula-1-f1-hogwarts-quidditch-harry-potter-serie_0_zoa8fEoetQ.html",
       "titulo": "Harry Potter se inspiró en la Fórmula 1 para una escena clave que todavía no vio la luz",
       "publicacion": "2026-12-28T21:38:45-03:00",
       "actualizacion": "2026-12-28T21:38:45-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/river-plate/river-plate-leonardo-ponzio_0_OZC58qBMIi.html",
       "titulo": "Las vacaciones de Ponzio: playa y relax junto a su familia",
       "publicacion": "2026-12-28T21:32:55-03:00",
       "actualizacion": "2026-12-28T21:32:55-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/gimnasia-y-esgrima/gimnasia-lp-milton-casco-vuelta-regreso-atletico-nacional_0_vrm6nSpSxS.html",
       "titulo": "Milton Casco vuelve a Gimnasia luego de 15 años: acuerdo de palabra y el sueño de jugar con su hijo",
       "publicacion": "2026-12-28T21:12:28-03:00",
       "actualizacion": "2026-12-28T21:13:56-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/futbol-internacional/gabigol-sigue-santos-prestamo-cruzeiro-copa-libertadores_0_SqDPihEKQo.html",
       "titulo": "Santos piensa en la Libertadores y no se desarma: Gabigol sigue por un año más",
       "publicacion": "2026-12-28T21:03:56-03:00",
       "actualizacion": "2026-12-28T21:03:56-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/platense/platense-favio-orsi-sergio-gomez-torneolocal-vicentelopez-libertadores-apertura2025-gastonarcieri-calamar-copaargentina-gloriaeterna-pretemporada-triplecompetencia-tense-refuerzos_0_kgvdf6C0xg.html",
       "titulo": "Orsi y Gómez, en Platense: \"Nos pusimos un saco que no es fácil de llevar\"",
       "publicacion": "2026-12-28T21:01:50-03:00",
       "actualizacion": "2026-12-28T21:01:50-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/boca-juniors/ranking-internacional-leandro-paredes-boca-encima-lionel-messi-neymar_0_IEeUYHfaId.html",
       "titulo": "Paredes, por encima de Messi y Neymar en un informe internacional",
       "publicacion": "2026-12-28T20:51:55-03:00",
       "actualizacion": "2026-12-28T20:51:55-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/futbol-ascenso/luis-garcia-nuevachicago-deportivomadryn-mataderos-bmetro-alejandronania-germanlanaro_0_pF3boqMhXI.html",
       "titulo": "Del descenso de Nueva Chicago al ascenso con Deportivo Madryn: la fuerte autocrítica de Luis García",
       "publicacion": "2026-12-28T20:35:45-03:00",
       "actualizacion": "2026-12-28T20:35:45-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/futbol-primera/deportivo-madryn-luis-garcia-primera-division-ricardosastre-nazarenosolis-colon-claudiocorvalan-ligaprofesional_0_rncdCctKla.html",
       "titulo": "Luis García, íntimo con Olé tras el histórico ascenso de Deportivo Madryn: \"Es un sueño cumplido dirigir en la elite\"",
       "publicacion": "2026-12-28T20:32:40-03:00",
       "actualizacion": "2026-12-28T20:32:40-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/futbol-internacional/america/dificil-presente-agustin-almendra-campeon-sudamericana-racing-descartado-gustavo-costas-cerro-porteno-falta-continuidad-minutos_0_HQMKB1EW3Z.html",
       "titulo": "El difícil presente de Agustín Almendra: de campeón de la Sudamericana a otra vez ser descartado por Gustavo Costas",
       "publicacion": "2026-12-28T20:28:28-03:00",
       "actualizacion": "2026-12-28T20:28:28-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/river-plate/river-intermiami-lionelmessi-monumental-leonardoponzio-riverid_0_ebiFHb9c4m.html",
       "titulo": "River vs. Inter Miami: nueva etapa de venta de entradas para socios",
       "publicacion": "2026-12-28T20:26:58-03:00",
       "actualizacion": "2026-12-28T20:26:58-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/futbol-internacional/julian-quinones-esposa-fallecio-lunes-ana-gabriela-amato_0_4d9t19wU3e.html",
       "titulo": "Luto en México: falleció la esposa de Julián Quiñones, goleador de la selección en el Mundial",
       "publicacion": "2026-12-28T20:15:27-03:00",
       "actualizacion": "2026-12-28T21:20:25-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/messi/messi-expande-negocio-inversiones-cd-nueva-elda-propietario-eldense-espana_0_2qF5ta6aC5.html",
       "titulo": "El club de futsal de España que involucró a Messi en una broma por el Día de los Inocentes",
       "publicacion": "2026-12-28T20:07:58-03:00",
       "actualizacion": "2026-12-28T20:07:58-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/boca-juniors/mateodelblanco-boca-juanromanriquelme-vascoarruabarrena-lautaroblanco-racingdeestrasburgo-ligue1_0_CxYBNPUzrN.html",
       "titulo": "La ventana que se le abrió a Boca por una prioridad para el Vasco Arruabarrena",
       "publicacion": "2026-12-28T20:06:32-03:00",
       "actualizacion": "2026-12-28T20:06:32-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/river-plate/river-borre-entrenando-pretemporada-entrenamiento_0_EssMJNXBZm.html",
       "titulo": "El delantero de River que no para en vacaciones",
       "publicacion": "2026-12-28T19:55:14-03:00",
       "actualizacion": "2026-12-28T20:18:37-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/river-plate/river-plate-maradona-cuerpo-tecnico-ponzio_0_GBo061N4kD.html",
       "titulo": "La historia que conecta a Maradona con el nuevo cuerpo técnico de River",
       "publicacion": "2026-12-28T19:40:45-03:00",
       "actualizacion": "2026-12-28T19:40:45-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/seleccion/seleccion-sub-20-fixture-sudamericano-posibles-nombres_0_npV4y3krB6.html",
       "titulo": "Sudamericano Sub 20: cuándo arranca, qué rivales tendrá Argentina y qué pibes destacados del fútbol argentino podrían ser convocados",
       "publicacion": "2026-12-28T19:30:48-03:00",
       "actualizacion": "2026-12-28T19:32:20-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/artes-marciales/ufc-buenos-aires-2027-santiago-ponzinibbio-dia-inocentes_0_F7g9ov96eQ.html",
       "titulo": "\"UFC Buenos Aires 2027\": el posteo de Ponzinibbio que ilusionó a los fanáticos de Argentina y resultó ser una broma por el Día de los Inocentes",
       "publicacion": "2026-12-28T19:11:14-03:00",
       "actualizacion": "2026-12-28T19:11:14-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/boca-juniors/lucasjanson-boca-gimnasialaplata-brandsen805-xeneize-velez-labombonera-vasco-lobo-continuidad-copainternacional-autocritica_0_Tj3Spx3GaT.html",
       "titulo": "Janson y el sabor agridulce de su paso por Boca: \"No fue el mejor, pero...\"",
       "publicacion": "2026-12-28T18:59:21-03:00",
       "actualizacion": "2026-12-28T18:59:21-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/futbol-internacional/fuerte-reclamo-cristiano-ronaldo-premio-globe-soccer-awards-ceremonia-dubai-paren-guerras-queremos-paz-mundo_0_AhdTciteRs.html",
       "titulo": "El fuerte reclamo de Cristiano Ronaldo en los Globe Soccer Awards: \"Paren las guerras, queremos paz en el mundo\"",
       "publicacion": "2026-12-28T18:58:45-03:00",
       "actualizacion": "2026-12-28T18:58:45-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/instituto/instituto-diegoflores-pretemporada-altacordoba-alexluna-laagustina-marcosledesma-leonelmosevich-facundosuarez-rosariocentral-francomoyano-hernandelafuente-agustinbravos-apertura-gustavoabregu-fernandoalarcon_0_Gos3u0YndA.html",
       "titulo": "Instituto puso primera: arrancó la pretemporada y aseguró continuidades en el plantel",
       "publicacion": "2026-12-28T18:51:00-03:00",
       "actualizacion": "2026-12-28T18:51:00-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/platense/favio-orsi-sergio-gomez-dupla-hizo-historia-inicio-segundo-ciclo-entrenadores-campeones-objetivos_0_7POfc2bXzy.html",
       "titulo": "Orsi-Gómez, la dupla que hizo historia en Platense, inició su segundo ciclo",
       "publicacion": "2026-12-28T18:46:48-03:00",
       "actualizacion": "2026-12-28T18:46:48-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/futbol-internacional/mauro-icardi-puede-volver-jugar-turquia-superliga-interes-gaziantep-pelear-descenso-libre-galatasaray_0_JPhf45rYtD.html",
       "titulo": "Mauro Icardi podría volver a jugar en Turquía: lo quiere un equipo que pelea por evitar el descenso",
       "publicacion": "2026-12-28T18:27:39-03:00",
       "actualizacion": "2026-12-28T18:27:39-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/voley/voley-bahiablanca-boca-river-gimnasia-bahiense_0_ARPvgjGaew.html",
       "titulo": "Llega el mejor vóley femenino del país juega en Bahía Blanca",
       "publicacion": "2026-12-28T18:26:07-03:00",
       "actualizacion": "2026-12-29T11:06:52-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/independiente/damianalbil-independiente-mercadodepases-gustavoalvarez_0_ZJLkP5LX5W.html",
       "titulo": "Albil, sobre la reconstrucción de Independiente: \"Nos va a llevar dos o tres mercados\"",
       "publicacion": "2026-12-28T18:24:21-03:00",
       "actualizacion": "2026-12-28T18:24:21-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/poli/candela-francisco-mundial-ajedrez-rapidas-resultado_0_1TOQbPX62P.html",
       "titulo": "La histórica actuación de una ajedrecista argentina en el Mundial de rápidas de Estambul",
       "publicacion": "2026-12-28T18:23:01-03:00",
       "actualizacion": "2026-12-28T18:23:01-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/atletico-tucuman/atletico-tucuman-sanmartin-clasico-tucumano-amistosos_0_a9U67ia1kc.html",
       "titulo": "Tucumán se paraliza: se confirmaron dos clásicos entre Atlético y San Martín",
       "publicacion": "2026-12-28T18:15:13-03:00",
       "actualizacion": "2026-12-28T18:15:13-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/tenis/musetti-carlos-alcaraz-final-djokovic-zverev-six-kings-slam_0_bIoiy84TtK.html",
       "titulo": "Batacazo: Djokovic eliminó a Zverev y Musetti bajó a Alcaraz para pasar a la final del Six Kings Slam",
       "publicacion": "2026-12-28T18:09:02-03:00",
       "actualizacion": "2026-12-28T18:09:02-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/boca-juniors/dwaynejohnson-boca-hollywood-laroca-felipesaruma-jumanjiopenworld-futbolargentino-xeneize-karengillan-river-argentina_0_p0PKojLez1.html",
       "titulo": "El inesperado regalo que recibió La Roca: “Ahora soy de Boca”",
       "publicacion": "2026-12-28T17:52:01-03:00",
       "actualizacion": "2026-12-28T17:52:01-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/futbol-internacional/club-gano-premio-competian-river-boca-globe-soccer-awards-ahly-egipto-fans-historic-club-award_0_1I9CnHReE1.html",
       "titulo": "¿Qué club ganó el premio por el que competían River y Boca en los Globe Soccer Awards?",
       "publicacion": "2026-12-28T17:33:06-03:00",
       "actualizacion": "2026-12-28T17:33:06-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/river-plate/river-cristianmedina-botafogo-leonardoponzio-boca_0_9DSe7AQKkX.html",
       "titulo": "Por qué lo de Cristian Medina a River está complicado",
       "publicacion": "2026-12-28T17:12:58-03:00",
       "actualizacion": "2026-12-28T17:12:58-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/basquet/quimsa-olimpico-clasico-santiagueno-liga-nacional-basquet_0_uFmrkxCn5A.html",
       "titulo": "Quimsa le ganó a Olímpico y se quedó con el clásico santiagueño de básquet",
       "publicacion": "2026-12-28T17:09:28-03:00",
       "actualizacion": "2026-12-28T17:09:28-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/futbol-primera/entrenar-messi-dibu-martinez-qatar-quedar-libre-union-dificil-momento-federico-gomes-gerth_0_llE3V8AdGz.html",
       "titulo": "De entrenar con Messi y el Dibu Martínez en Qatar a quedar libre en Unión: el difícil momento de Federico Gomes Gerth",
       "publicacion": "2026-12-28T17:04:41-03:00",
       "actualizacion": "2026-12-28T17:04:41-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/lanus/lanus-acordo-llegada-cristian-tarragona-maximo-goleador-futbol-argentino-2026_0_LDa7EpLIPh.html",
       "titulo": "Lanús, cerca de cerrar a su nueve: Cristian Tarragona, el máximo goleador de 2026",
       "publicacion": "2026-12-28T16:52:44-03:00",
       "actualizacion": "2026-12-28T17:45:38-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/futbol-internacional/inglaterra/everton-vs-manchester-city-enzo-fernandez-premier-league-dia-hora-ver-tv-online-formaciones_0_1pjCLQVIHY.html",
       "titulo": "Everton vs. Manchester City, por la Premier League: hora, TV y probables formaciones",
       "publicacion": "2026-12-28T16:38:00-03:00",
       "actualizacion": "2026-12-28T18:00:31-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/river-plate/river-martinez-quarta-kimberley-mar-plata_0_F7kycj29k6.html",
       "titulo": "Martínez Quarta se entrenó en el club en el que dio sus primeros pasos",
       "publicacion": "2026-12-28T16:26:13-03:00",
       "actualizacion": "2026-12-28T16:26:13-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/mls/inter-miami/sergio-rochet-refuerzo-inter-miami-descendo-inter-porto-alegre_0_PxXTMRfBXV.html",
       "titulo": "El arquero que descendió en Brasil y está cerca de ser compañero de Messi en Inter Miami",
       "publicacion": "2026-12-28T16:24:16-03:00",
       "actualizacion": "2026-12-28T16:24:16-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/boca-juniors/tiagopalacios-boca-estudiantes-agustinalayes-vascoarruabarrena-miltongimenez_0_U80Dal0whj.html",
       "titulo": "La revelación desde Estudiantes sobre el pase de Tiago Palacios: \"Lo de Boca hoy no está\"",
       "publicacion": "2026-12-28T16:17:52-03:00",
       "actualizacion": "2026-12-28T16:26:18-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/futbol-internacional/cristiano-ronaldo-anticipo-fin-retiro-lionel-messi-dijo-globe-soccer-awards_0_oCzHvUb7Lg.html",
       "titulo": "Cristiano Ronaldo anticipó el fin de una era en el fútbol: \"Messi y yo nos retiraremos muy pronto\"",
       "publicacion": "2026-12-28T16:11:21-03:00",
       "actualizacion": "2026-12-28T16:11:21-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/futbol-primera/futbol-argentino-liga-profesional-river-boca-platense-rosario-central_0_HkjDuJxIaW.html",
       "titulo": "El fútbol argentino no tiene paciencia: casi la mitad de los clubes tendrá nuevo DT en 2027",
       "publicacion": "2026-12-28T15:46:53-03:00",
       "actualizacion": "2026-12-28T15:46:53-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/river-plate/river-alvaro-montoro-mercado-pases-gusta-interesa-oferta-botafogo-historia_0_QPIyacxKgX.html",
       "titulo": "Montoro, el revulsivo de 16 millones que gusta en River: cómo juega y cuál sería el plan para ficharlo",
       "publicacion": "2026-12-28T15:45:56-03:00",
       "actualizacion": "2026-12-28T17:28:37-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/futbol-internacional/america/botafogo-estudiantes-gaston-benedetti-refuerzo-brasileirao-descenso_0_KKRmV7sSed.html",
       "titulo": "Tras el descenso, Botafogo sumó a un finalista de Libertadores con Estudiantes para volver a Primera",
       "publicacion": "2026-12-28T15:35:12-03:00",
       "actualizacion": "2026-12-28T15:35:12-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/independiente/independiente-agustinmarchesin-estudiantes-boca_0_LwYtmgayeP.html",
       "titulo": "Independiente se metió en la pelea por Marchesin: qué dijeron en Estudiantes",
       "publicacion": "2026-12-28T15:25:53-03:00",
       "actualizacion": "2026-12-28T15:25:53-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/newells-old-boys/lorenzo-faravelli-vuelta-newells-conferencia-prensa-berizzo_0_dyDqmy1sgV.html",
       "titulo": "Faravelli sobre su vuelta a Newell's: \"Es el desafío más importante de mi carrera\"",
       "publicacion": "2026-12-28T15:04:45-03:00",
       "actualizacion": "2026-12-28T15:04:45-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/boca-juniors/boca-mensaje-reflexion-ano-santiago-ruso-ascacibar-tricampeonato-goles_0_rqCpV4pwXA.html",
       "titulo": "El ambicioso mensaje de Ascacibar a los hinchas de Boca para el 2027",
       "publicacion": "2026-12-28T15:01:27-03:00",
       "actualizacion": "2026-12-28T15:01:27-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/central-cordoba-santiago-del-estero/central-cordoba-metio-refuerzo-campeon-sudamericana-ramiro-carrera-nuevo-jugador-ferroviario_0_2l6oSo9wJ6.html",
       "titulo": "Central Córdoba metió un refuerzo campeón de la Sudamericana",
       "publicacion": "2026-12-28T14:59:53-03:00",
       "actualizacion": "2026-12-28T14:59:53-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/futbol-primera/mensaje-tomas-palacios-operado-rodilla-estudiantes-pincha_0_tL8JlpmAUK.html",
       "titulo": "El mensaje de Tomás Palacios a los hinchas de Estudiantes tras la operación de rodilla",
       "publicacion": "2026-12-28T14:54:49-03:00",
       "actualizacion": "2026-12-28T14:54:49-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/estudiantes/estudiantes-plata-pretemporada-cacique-medina-eros-mancuso_0_6xHAgM4w6H.html",
       "titulo": "Con un regreso y la incorporación de tres juveniles, Estudiantes empezó con su pretemporada en City Bell",
       "publicacion": "2026-12-28T14:51:12-03:00",
       "actualizacion": "2026-12-28T14:51:47-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/futbol-internacional/cristiano-ronaldo-kylian-mbappe-balon-oro-globe-soccer-awards_0_bO0QFXrIBB.html",
       "titulo": "De tenerlo en el póster de su habitación a ser el ídolo de su hijo: el elogio de Cristiano Ronaldo a Mbappé",
       "publicacion": "2026-12-28T14:38:34-03:00",
       "actualizacion": "2026-12-28T15:15:36-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/racing/racing-barros-schelotto-asuncion_0_VmWIXDAAho.html",
       "titulo": "Cómo fue la primera práctica de Racing con Guillermo Barros Schelotto al mando",
       "publicacion": "2026-12-28T14:24:31-03:00",
       "actualizacion": "2026-12-28T14:24:31-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/fuera-de-juego/momentos-insolitos-bizarros-2026-futbol-deporte_0_z28OnRnVhd.html",
       "titulo": "Los 12 momentos más insólitos del mundo del deporte en 2026",
       "publicacion": "2026-12-28T14:10:42-03:00",
       "actualizacion": "2026-12-28T14:10:42-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/independiente/santiagoarias-independiente-damianalbil-gustavoalvarez_0_K9czcQ4dHT.html",
       "titulo": "El jugador que está en conflicto y podría irse de Independiente",
       "publicacion": "2026-12-28T13:48:15-03:00",
       "actualizacion": "2026-12-28T13:48:15-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/futbol-internacional/globe-soccer-awards-vivo-ganadores-nominados-argentinos-boca-river-messi-dibu-paz_0_rYce69kbfG.html",
       "titulo": "Globe Soccer Awards 2026: todos los ganadores, con Mbappé como futbolista del año y la distinción a Cristiano Ronaldo",
       "publicacion": "2026-12-28T13:38:14-03:00",
       "actualizacion": "2026-12-28T17:58:31-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/futbol-internacional/espana/julian-alvarez-diego-simeone-atletico-madrid-rayo-vallecano_0_3jZARGhizc.html",
       "titulo": "La gran noticia que recibió el Cholo Simeone con Julián Álvarez",
       "publicacion": "2026-12-28T13:36:57-03:00",
       "actualizacion": "2026-12-28T13:36:57-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/lanus/polemica-lanus-yoshan-valois-campeonato-plata-copa-videojuegos-lesion-video-paso-premio-descargo-dijo_0_pwqWAniRBL.html",
       "titulo": "Polémica en Lanús: un futbolista del plantel salió campeón de un torneo amateur en Colombia y casi se lesiona",
       "publicacion": "2026-12-28T13:16:00-03:00",
       "actualizacion": "2026-12-28T13:16:00-03:00",
-      "estado_fecha": "publicada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/boca-juniors/boca-declaraciones-entrenador-diego-martinez-elogios-vasco-arruabarrena_0_JUn20SZFuI.html",
@@ -1231,629 +1840,13 @@
       "titulo": "River, hoy EN VIVO: mercado de pases, amistoso y últimas noticias del lunes 28 de diciembre",
       "publicacion": "2026-12-28T09:20:24-03:00",
       "actualizacion": "2026-12-28T18:10:41-03:00",
-      "estado_fecha": "actualizada en ventana"
+      "estado_fecha": "anterior, actualización no confirmada"
     },
     {
       "url": "https://www.ole.com.ar/boca-juniors/cifra-millonaria-salida-miguel-merentiel-boca-tigres-mercado-pases_0_6KeJg5SBDO.html",
       "titulo": "La millonaria cifra que Boca quiere por Merentiel ante el interés de México",
       "publicacion": "2026-12-28T09:17:19-03:00",
       "actualizacion": "2026-12-28T09:17:19-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/futbol-internacional/america/palmeiras-boca-recopa-sudamericana-fecha-calendario-partidos-brasileirao_0_l5n32xEnmV.html",
-      "titulo": "El increíble calendario de Palmeiras antes de la serie con Boca por la Recopa Sudamericana",
-      "publicacion": "2026-12-28T09:06:42-03:00",
-      "actualizacion": "2026-12-28T09:08:00-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/futbol-internacional/america/zico-xuxa-maracana-brasil-recital-polemica-palo_0_8yLG6yBZto.html",
-      "titulo": "El palito de Zico contra la administración del Maracaná por el show de Xuxa: \"Fue muy insensible\"",
-      "publicacion": "2026-12-28T09:04:02-03:00",
-      "actualizacion": "2026-12-28T09:04:02-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/futbol-internacional/italia/palabra-oficial-fiorentina-futuro-franco-mastantuono-vinculo-real-madrid_0_03E0JnkXju.html",
-      "titulo": "La palabra oficial de la Fiorentina sobre el futuro de Mastantuono y su vínculo con Real Madrid",
-      "publicacion": "2026-12-28T08:26:06-03:00",
-      "actualizacion": "2026-12-28T08:26:06-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/futbol-internacional/inglaterra/dibu-martinez-chelsea-joao-pedro-elogio-argentina-brasil_0_I1lMXN4EC9.html",
-      "titulo": "El halago de Dibu Martínez a un futbolista brasileño",
-      "publicacion": "2026-12-28T08:10:24-03:00",
-      "actualizacion": "2026-12-28T08:10:24-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/san-lorenzo/san-lorenzo-facundo-farias-esposa-rumores-advertencia_0_7bUvVKKuTu.html",
-      "titulo": "La tajante advertencia que hizo la mujer de Farías para frenar los rumores sobre una posible salida de San Lorenzo",
-      "publicacion": "2026-12-28T07:32:09-03:00",
-      "actualizacion": "2026-12-28T09:06:45-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/futbol-internacional/espana/chacho-coudet-elche-espana-practica-foto_0_cZbSFpZyXr.html",
-      "titulo": "La primera foto del Chacho Coudet en funciones como técnico del Elche",
-      "publicacion": "2026-12-28T07:28:09-03:00",
-      "actualizacion": "2026-12-28T07:28:09-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/agenda-deportiva/agenda-deportiva-lunes-28-diciembre-hora-ver-tv-online-formaciones_0_QosBsWm4Ec.html",
-      "titulo": "Agenda deportiva de hoy, lunes 28 de diciembre: partidos, horario y TV para ver fútbol, básquet y más",
-      "publicacion": "2026-12-28T06:01:03-03:00",
-      "actualizacion": "2026-12-28T06:01:03-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/boca-juniors/video-saludo-homenaje-jose-manuel-lopez-martin-palermo-muchas-gracias-respuesta-san-lorenzo-corrientes_0_62IIteMEoP.html",
-      "titulo": "Video: el saludo y el homenaje del Flaco López a Martín Palermo y la reacción del Titán",
-      "publicacion": "2026-12-27T22:51:45-03:00",
-      "actualizacion": "2026-12-27T22:51:45-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/opinion/opinion-coudet-contraste-impacta-elche-river_0_XT5k6ygsDz.html",
-      "titulo": "Coudet, un contraste que impacta",
-      "publicacion": "2026-12-27T21:44:34-03:00",
-      "actualizacion": "2026-12-27T21:44:34-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/basquet/escandalo-incendio-final-femenina-basquet-turquia-violencia-incidentes-galatasaray-fenerbahce_0_fRIeCaWT8A.html",
-      "titulo": "Escándalo, bengalas e incendio: se suspendió la final de básquet femenino en Turquía por graves incidentes",
-      "publicacion": "2026-12-27T21:33:18-03:00",
-      "actualizacion": "2026-12-27T21:33:18-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/futbol-internacional/espana/vuelo-avioneta-nordeste-brasil-buceo-tiburones-maldivas-excentricas-vacaciones-vinicius-mbappe-estrellas-real-madrid-amigospareja-ester-exposito-fotos-videos_0_aE9FLo5J8r.html",
-      "titulo": "De vuelo sobre Brasil a buceo con tiburones en las Maldivas: las excéntricas vacaciones de Vinicius y Mbappé",
-      "publicacion": "2026-12-27T21:15:05-03:00",
-      "actualizacion": "2026-12-27T21:32:26-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/boca-juniors/refuerzo-millonario-palmeiras-recopa-sudamericana-boca-2027_0_7v3kN2rh0k.html",
-      "titulo": "Atención, Boca: Palmeiras tiene cerrado un refuerzo millonario para la Recopa",
-      "publicacion": "2026-12-27T20:57:58-03:00",
-      "actualizacion": "2026-12-27T20:57:58-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/river-plate/thiagoalmada-river-europa-olympiquedelyon-atleticodemadrid-atlantaunited-botafogo-velez_0_6KjVlpLWpY.html",
-      "titulo": "El sorprendente registro de Almada en River que deja atrás su paso por Europa",
-      "publicacion": "2026-12-27T20:50:57-03:00",
-      "actualizacion": "2026-12-27T20:50:57-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/lanus/nicolasrusso-lanus-publicovisitante-partidos-torneoapertura-ligaprofesional_0_5MT8KA5nPl.html",
-      "titulo": "La medida que tomará Lanús para el Torneo Apertura: \"Vamos a habilitar los visitantes en todos los partidos\"",
-      "publicacion": "2026-12-27T20:39:30-03:00",
-      "actualizacion": "2026-12-27T20:39:30-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/river-plate/beltran-maidana-carilo-chipa-playa-river-campeon_0_oqLcCVGXb4.html",
-      "titulo": "\"Súper amorosos\": vende chipá en Cariló y cumplió un sueño con dos campeones de River",
-      "publicacion": "2026-12-27T20:30:08-03:00",
-      "actualizacion": "2026-12-27T20:30:08-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/futbol-internacional/enzo-fernandez-mauricio-pochettino-emiliano-martinez-manchester-united-chelsea-everton-manchester-city-benfica-partidos-cerrar-2026_0_bes5q5KjeK.html",
-      "titulo": "Con varios argentinos, los cinco partidos imperdibles antes de Año Nuevo",
-      "publicacion": "2026-12-27T20:29:53-03:00",
-      "actualizacion": "2026-12-27T20:29:53-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/messi/solidario-gesto-messi-carta-nena-inundaciones-corrientes-antonella-garcia_0_7jjzixC0Ce.html",
-      "titulo": "La solidaria respuesta de Messi a la carta de una nena afectada por las inundaciones en Corrientes",
-      "publicacion": "2026-12-27T20:26:48-03:00",
-      "actualizacion": "2026-12-27T20:26:48-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/san-lorenzo/san-lorenzo-culotta-presidente-hablo-crisis-economia-cuello-tripichio_0_zsIri6tbgX.html",
-      "titulo": "Culotta dijo que \"no le quedó grande\" el cargo de presidente, se refirió al mercado de pases y anunció reducciones importantes",
-      "publicacion": "2026-12-27T20:21:20-03:00",
-      "actualizacion": "2026-12-27T20:21:20-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/basquet/nba-historico-record-cooper-flagg-triunfo-dallas-marca-comparte-luka-doncic_0_ItYNJMKwsM.html",
-      "titulo": "NBA: el histórico récord de Cooper Flagg en el triunfo de Dallas y la marca que comparte con Luka Doncic",
-      "publicacion": "2026-12-27T20:02:50-03:00",
-      "actualizacion": "2026-12-27T20:02:50-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/fuera-de-juego/mauro-icardi-revelo-sexo-primer-hijo-espera-china-suarez-embarazo-nene-nena-romantica-foto_0_CzqRlB20dN.html",
-      "titulo": "Mauro Icardi reveló el sexo del hijo que espera junto a la China Suárez",
-      "publicacion": "2026-12-27T19:40:13-03:00",
-      "actualizacion": "2026-12-27T19:40:13-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/autos/franco-colapinto-mural-pena-fc43-anibal-renoleta_0_ssvlQACiDb.html",
-      "titulo": "Colapinto tiene su mural, pero eso no fue todo: el detrás de escena de la última Peña FC43 del 2026",
-      "publicacion": "2026-12-27T19:29:07-03:00",
-      "actualizacion": "2026-12-27T19:29:07-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/futbol-internacional/america/angel-romero-oscarromero-cerroporteno-refuerzos-gustavocostas-pretemporada_0_oTcfVFuFMk.html",
-      "titulo": "Ángel y Óscar Romero jugarán nuevamente juntos: esta vez en el Cerro Porteño de Gustavo Costas",
-      "publicacion": "2026-12-27T19:24:55-03:00",
-      "actualizacion": "2026-12-27T19:24:55-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/futbol-ascenso/b-nacional/felipeobradovich-ferro-fcnuremberg-primeranacional-bundesliga2_0_eJowSjPOoK.html",
-      "titulo": "Del Ascenso a Europa sin escalas: el nuevo caso que integra una lista selecta",
-      "publicacion": "2026-12-27T19:22:17-03:00",
-      "actualizacion": "2026-12-27T19:22:17-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/san-lorenzo/iker-muniain-recordo-paso-san-lorenzo-dijo_0_iz6aJOHrRP.html",
-      "titulo": "Iker Muniain recordó su paso por San Lorenzo: \"Lo extraño muchísimo cada día\"",
-      "publicacion": "2026-12-27T19:16:46-03:00",
-      "actualizacion": "2026-12-27T19:16:46-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/futbol-internacional/inglaterra/brentford-arquero-ellery-balcombe-debut-premier-league-espera-papa_0_BuxamsPUPd.html",
-      "titulo": "Perdió a su papá hace un mes y debutó en la Premier League después de casi 20 años de espera",
-      "publicacion": "2026-12-27T19:16:46-03:00",
-      "actualizacion": "2026-12-27T19:16:46-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/futbol-internacional/america/alegria-jonatan-gomez-regreso-futbol-brasil-sportivo-alagoano-ludopatia-ascenso-brasil_0_SR5g99EfTl.html",
-      "titulo": "La alegría de Jonatan Gómez por su vuelta al fútbol en Brasil: \"Mi cara lo dice todo\"",
-      "publicacion": "2026-12-27T19:10:29-03:00",
-      "actualizacion": "2026-12-27T19:10:29-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/futbol-primera/serie-rio-plata-2027-equipos-confirmados-fechas-sedes-tv-river-san-lorenzo-estudiantes-gimnasia-velez-talleres-banfield-huracan_0_B6zquKT8Y9.html",
-      "titulo": "Serie Río de la Plata 2027: los 25 equipos confirmados, fechas, sedes y más",
-      "publicacion": "2026-12-27T19:00:22-03:00",
-      "actualizacion": "2026-12-27T19:00:22-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/boca-juniors/reconocimiento-boca-video-canal-oficial-redes-alvaro-montero-arquero_0_HnHzCZPH9b.html",
-      "titulo": "El gran reconocimiento de Boca al semestre de Álvaro Montero",
-      "publicacion": "2026-12-27T18:43:48-03:00",
-      "actualizacion": "2026-12-27T18:43:48-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/river-plate/river-alvaromontoro-botafogo-palmeiras-velez_0_HFg7pGDsj5.html",
-      "titulo": "La fuerte competencia que tiene River por el pase de Álvaro Montoro",
-      "publicacion": "2026-12-27T18:23:34-03:00",
-      "actualizacion": "2026-12-27T18:23:34-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/san-lorenzo/san-lorenzo-ignacio-perruzzi-ruben-insua-interes-oferta-godoy-cruz-union_0_IxAPEPYo1z.html",
-      "titulo": "Perruzzi, con poca participación con Insua por una lesión, en la mira de dos equipos de Primera",
-      "publicacion": "2026-12-27T18:20:29-03:00",
-      "actualizacion": "2026-12-27T18:20:29-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/futbol-internacional/inglaterra/mauricio-pochettino-abrazo-jugadores-manchester-united-victoria-nottinghan-forest-merecian-sufriendo-descenso_0_WweZC3aBdi.html",
-      "titulo": "Mauricio Pochettino se abrazó a sus jugadores en el triunfo del Manchester United: \"Se lo merecían, porque están sufriendo\"",
-      "publicacion": "2026-12-27T18:14:20-03:00",
-      "actualizacion": "2026-12-27T18:14:20-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/futbol-internacional/america/lionelmessi-leandroparedes-flacolopez-nominados-reydeamerica-premio-elpais-lionelscaloni-vascoarruabarrena-mejor-dt_0_8G7P3aCFh0.html",
-      "titulo": "El prestigioso premio al que fueron nominados Messi, Paredes y el Flaco López",
-      "publicacion": "2026-12-27T18:10:37-03:00",
-      "actualizacion": "2026-12-27T18:10:37-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/informacion-general/conmocion-luto-fallecimiento-stephen-bitok-futbolista-nigeria_0_ueXhXrnR0B.html",
-      "titulo": "Conmoción por el fallecimiento de un futbolista nigeriano que se desvaneció en plena práctica",
-      "publicacion": "2026-12-27T18:02:57-03:00",
-      "actualizacion": "2026-12-27T18:02:57-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/independiente/santiagomele-rodrigorey-gustavoalvarez-independiente-joaquinblazquez_0_hGQchAo8iw.html",
-      "titulo": "El puesto que quedó debilitado y que preocupa en Independiente",
-      "publicacion": "2026-12-27T18:02:46-03:00",
-      "actualizacion": "2026-12-27T18:02:46-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/futbol-internacional/inglaterra/leyenda-manchester-united-roy-keane-elogio-banco-mauricio-pochettino-triunfo-premier-league_0_2eGdlbQGUT.html",
-      "titulo": "Una leyenda del Manchester United bancó a Pochettino después del triunfo: \"Fue la mejor actuación en meses\"",
-      "publicacion": "2026-12-27T17:55:50-03:00",
-      "actualizacion": "2026-12-27T17:57:25-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/tenis/lorenzo-musetti-saco-ex-n1-ahora-medira-carlos-alcaraz-busca-final-6-palos-dolares-torneo-exhibicion-riad-six-kings-slam-alexander-zverev-novak-djokovic-casper-ruud_0_wZC5EIhZoG.html",
-      "titulo": "Musetti bajó a Medvedev e irá ante Alcaraz por un lugar en la final de los seis palos verdes en Riad",
-      "publicacion": "2026-12-27T17:44:14-03:00",
-      "actualizacion": "2026-12-27T18:57:33-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/autos/anibal-colapinto-ole-mural-franco-san-andres-giles-pena_0_me3gXyDwTD.html",
-      "titulo": "Aníbal Colapinto con Olé: la anécdota previa al debut de Franco, el 43 que siempre está y la emoción al hablar de sus hijos",
-      "publicacion": "2026-12-27T17:39:00-03:00",
-      "actualizacion": "2026-12-27T17:39:00-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/maradona/corasaniti-medico-examen-maradona-autopsia-dijo-fallo-justicia_0_3KtqnG9lto.html",
-      "titulo": "El forense que hizo la autopsia de Maradona: \"A Diego lo dejaron morir, se hizo justicia\"",
-      "publicacion": "2026-12-27T17:31:56-03:00",
-      "actualizacion": "2026-12-27T17:31:56-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/futbol-internacional/mls/inter-miami-mercado-pases-superdraf-mls-concachampions-messi-refuerzos_0_pmsYaHd8QI.html",
-      "titulo": "El Inter Miami de Messi piensa en 2027: SuperDraft, mercado activo y Concachampions en la mira",
-      "publicacion": "2026-12-27T17:18:25-03:00",
-      "actualizacion": "2026-12-27T17:18:25-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/river-plate/river-plate-mostaza-merlo-entrevista-ole_0_CsDNMXDifU.html",
-      "titulo": "Mostaza a Olé sobre su vuelta a River: “Mi casa”",
-      "publicacion": "2026-12-27T17:04:06-03:00",
-      "actualizacion": "2026-12-27T17:04:06-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/tenis/insolito-ex-medallista-paris-ahora-perdera-abierto-australia-agente-olvido-anotarlo-chino-zhizhen-zhang_0_kQVFIMeiUy.html",
-      "titulo": "Insólito: fue medallista olímpico y se perderá el Abierto de Australia porque su representante se olvidó de inscribirlo",
-      "publicacion": "2026-12-27T16:59:47-03:00",
-      "actualizacion": "2026-12-27T16:59:47-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/futbol-internacional/espana/coudet-espana-dirigir-elche-debuta-primer-entrenamiento-detalles-laliga_0_cdppwb8aWJ.html",
-      "titulo": "Coudet ya está en España para dirigir al Elche: cuándo es su primera práctica y contra quién debuta",
-      "publicacion": "2026-12-27T16:59:11-03:00",
-      "actualizacion": "2026-12-27T16:59:11-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/futbol-primera/jugaban-viejos-apertura-clausura-campeones-equipos-pasaron_0_FaMYRUcek5.html",
-      "titulo": "Los viejos Apertura y Clausura: su implementación, campeones y equipos que hoy ya no están en Primera",
-      "publicacion": "2026-12-27T16:55:06-03:00",
-      "actualizacion": "2026-12-27T16:55:06-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/racing/racing-guillermo-barros-schelotto-pretemporada_0_yqwIKjAUZA.html",
-      "titulo": "Guillermo Barros Schelotto pone primera en Racing a la espera de refuerzos: empezará a definir a quiénes no tendrá en cuenta",
-      "publicacion": "2026-12-27T16:52:01-03:00",
-      "actualizacion": "2026-12-27T16:52:01-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/deportivo-madryn/deportivo-madryn-primera-division-ascenso-debut-independiente-planificacion_0_pBSX9JKdC8.html",
-      "titulo": "Informe Olé: la planificación de Deportivo Madryn para su debut en Primera",
-      "publicacion": "2026-12-27T16:49:28-03:00",
-      "actualizacion": "2026-12-27T17:16:44-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/boca-juniors/williams-alarcon-mexico-boca-necaxa-oferta-salida-mercado-pases_0_9ZiRjUkwfz.html",
-      "titulo": "Atento, Boca: desde México vienen por un jugador que perdió mucho terreno con el Vasco",
-      "publicacion": "2026-12-27T16:49:06-03:00",
-      "actualizacion": "2026-12-27T16:49:06-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/futbol-internacional/inglaterra/arenga-gringo-heinze-jugadores-arsenal-espanol-premier-league_0_JSPEQ8cgFh.html",
-      "titulo": "La arenga del Gringo Heinze para los jugadores del Arsenal... ¡en español!",
-      "publicacion": "2026-12-27T16:19:19-03:00",
-      "actualizacion": "2026-12-27T16:19:19-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/tenis/andreeva-vencio-sabalenka-llevo-millonada-torneo-exhibicion-corea-sur_0_TTIxfHBTPz.html",
-      "titulo": "Andreeva aplastó a Sabalenka, se quedó con una fortuna en una exhibición y avisó: \"Quiero mucho más\"",
-      "publicacion": "2026-12-27T16:06:18-03:00",
-      "actualizacion": "2026-12-27T16:21:26-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/futbol-internacional/jugo-cristiano-ronaldo-ultimo-partido-2026-nassr_0_oT0zJlYsDC.html",
-      "titulo": "¿Por qué no jugó Cristiano Ronaldo en el último partido del año para Al Nassr?",
-      "publicacion": "2026-12-27T15:45:14-03:00",
-      "actualizacion": "2026-12-27T15:45:14-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/river-plate/river-categoria2017-virgendelujan-benjaminmorales_0_HUlgRL0uiw.html",
-      "titulo": "La promesa cumplida en Luján por los chicos de la 2017 de River tras un año récord",
-      "publicacion": "2026-12-27T15:31:49-03:00",
-      "actualizacion": "2026-12-27T15:31:49-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/boca-juniors/leo-flores-descanso-competencia-espera-boca_0_YgovcyxQTO.html",
-      "titulo": "Leo Flores, del descanso a la competencia que lo espera en Boca",
-      "publicacion": "2026-12-27T15:22:55-03:00",
-      "actualizacion": "2026-12-27T17:33:03-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/river-plate/river-silva-fabbiani-necochea_0_7q3I3WwQOG.html",
-      "titulo": "Video: la emotiva cena de fin de año de Lucas Silva en su pueblo con el Ogro Fabbiani",
-      "publicacion": "2026-12-27T14:41:17-03:00",
-      "actualizacion": "2026-12-27T14:41:17-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/futbol-internacional/blooper-asia-champions-nassr-wasl_0_hM6Zp3PPOM.html",
-      "titulo": "El blooper del arquero de Al Nassr en la Champions League de Asia",
-      "publicacion": "2026-12-27T14:35:10-03:00",
-      "actualizacion": "2026-12-27T15:27:35-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/newells-old-boys/newells-berizzo-primer-entrenamiento_0_gUrLVSxqnm.html",
-      "titulo": "Newell's: con un refuerzo, el primer día de entrenamiento de la era Berizzo",
-      "publicacion": "2026-12-27T13:54:35-03:00",
-      "actualizacion": "2026-12-27T14:14:38-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/boca-juniors/ano-bestial-merentiel-logro-futbol-argentino_0_ErSmyjx4LO.html",
-      "titulo": "Año Bestial: Merentiel y su logro en el fútbol argentino",
-      "publicacion": "2026-12-27T13:16:54-03:00",
-      "actualizacion": "2026-12-27T13:16:54-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/river-plate/river-espindola-rojas-ponzio_0_PmQGxG2xqe.html",
-      "titulo": "El lindo gesto de Espíndola en su pueblo tras ser figura en el campeón",
-      "publicacion": "2026-12-27T13:01:14-03:00",
-      "actualizacion": "2026-12-27T13:01:14-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/velez/velez-quinteros-presentacion-velez_0_2Wp6qpBHju.html",
-      "titulo": "Quinteros, otra vez en Vélez: \"Quiero ganar la Sudamericana, hay que pensar en grande\"",
-      "publicacion": "2026-12-27T12:55:46-03:00",
-      "actualizacion": "2026-12-27T12:57:00-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/futbol-internacional/inglaterra/manchester-united-nottingham-forest-premier-league-mauricio-pochettino-descenso_0_7kbh5vfvbU.html",
-      "titulo": "El Manchester United de Mauricio Pochettino ganó y salió de la zona de descenso",
-      "publicacion": "2026-12-27T12:45:27-03:00",
-      "actualizacion": "2026-12-27T17:54:27-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/river-plate/river-driussi-ponzio-lucasbeltran_0_kQNGHheeNr.html",
-      "titulo": "Sebastián Driussi, el goleador de la resiliencia en River: superó seis lesiones para ser bicampeón",
-      "publicacion": "2026-12-27T12:08:46-03:00",
-      "actualizacion": "2026-12-27T12:08:46-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/racing/racing-ubeda-campeon-2001_0_74TZieCl2u.html",
-      "titulo": "Claudio Ubeda, capitán del Racing campeón de 2001, con Olé: \"Teníamos un convencimiento atroz\"",
-      "publicacion": "2026-12-27T12:00:53-03:00",
-      "actualizacion": "2026-12-27T12:57:49-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/rosario-central/werner-dolor-titulos-perdidos-river-boca-rosario-central-2027-imagino-jugando-todas-finales_0_6KnC6jplf3.html",
-      "titulo": "Werner, del dolor por los títulos perdidos con River y Boca al Central 2027: \"Lo imagino jugando todas las finales\"",
-      "publicacion": "2026-12-27T11:50:32-03:00",
-      "actualizacion": "2026-12-27T11:50:32-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/boca-juniors/operativo-salida-boca-acordo-prestamos-lista-prescindibles-vasco_0_ECQsH1zy4j.html",
-      "titulo": "Operativo salida: Boca ya acordó tres préstamos de la lista de prescindibles del Vasco",
-      "publicacion": "2026-12-27T11:42:53-03:00",
-      "actualizacion": "2026-12-27T11:42:53-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/sarmiento-junin/sarmiento-junin-inicio-pretemporada-juan-insaurralde-jugador-viejo-futbol-argentino_0_9biHSPkwQh.html",
-      "titulo": "Un año más: con el jugador más veterano del fútbol argentino, Sarmiento arrancó su pretemporada",
-      "publicacion": "2026-12-27T11:37:42-03:00",
-      "actualizacion": "2026-12-27T11:37:42-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/fuera-de-juego/max-verstappen-anotado-jugar-copinha-2027-torneo-juvenil-sub-20-brasil-batalhao-fc_0_O90AhZf5uz.html",
-      "titulo": "Inédito: un equipo brasileño anotó a Max Verstappen",
-      "publicacion": "2026-12-27T10:33:16-03:00",
-      "actualizacion": "2026-12-27T10:33:16-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/argentinos/argentinos-juniors-pretemporada-copa-libertadores-nico_0_SWXKxFgCVQ.html",
-      "titulo": "Arrancó la puesta a punto: Argentinos regresó a los entrenamientos de cara al 2027",
-      "publicacion": "2026-12-27T10:28:35-03:00",
-      "actualizacion": "2026-12-27T10:28:35-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/river-plate/river-plate-prestamos_0_ZFCqdD6IEO.html",
-      "titulo": "Uno por uno, los jugadores de River que deben volver de préstamos",
-      "publicacion": "2026-12-27T10:20:10-03:00",
-      "actualizacion": "2026-12-27T16:35:11-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/boca-juniors/paredes-arruabarrena-van-racha-boca-quiere-cortar-2026_0_wTKQCG49H8.html",
-      "titulo": "Paredes y Arruabarrena van por otra racha que Boca quiere cortar en 2026",
-      "publicacion": "2026-12-27T10:19:46-03:00",
-      "actualizacion": "2026-12-27T10:19:46-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/futbol-internacional/lugar-inglaterra-garnacho-radar-roma-italia-chelsea-aston-villa-inglaterra-mercado-pases_0_vcH92URyAR.html",
-      "titulo": "Sin lugar en Inglaterra, Garnacho aparece en el radar de la Roma",
-      "publicacion": "2026-12-27T10:18:56-03:00",
-      "actualizacion": "2026-12-27T10:18:56-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/futbol-internacional/inglaterra/dibu-martinez-chelsea-coventry-city-premier-league_0_b0gUK8zoXu.html",
-      "titulo": "Y Chelsea va: con grandes atajadas de Dibu Martínez, los Blues vencieron 3-1 a Coventry City",
-      "publicacion": "2026-12-27T09:52:06-03:00",
-      "actualizacion": "2026-12-27T12:55:03-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/futbol-internacional/inglaterra/geronimo-rulli-manchester-city-donnarumma-titular-arco_0_bDRx2hOqXl.html",
-      "titulo": "Sin minutos en Premier, pero firme en los penales: así llega Rulli a la chance de ser titular en el City",
-      "publicacion": "2026-12-27T09:25:55-03:00",
-      "actualizacion": "2026-12-27T09:25:55-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/river-plate/river-plate-santiago-espindola_0_TmT4wr9YDQ.html",
-      "titulo": "Las anécdotas del formador de Santi Espíndola: \"Se iba a cazar liebres y llegaba tarde a los partidos, ja\"",
-      "publicacion": "2026-12-27T09:23:48-03:00",
-      "actualizacion": "2026-12-27T09:23:48-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/estudiantes/estudiantes-marchesin-acordado-sucesor-muslera_0_n36FLiVCCo.html",
-      "titulo": "Estudiantes: Marchesin tiene todo acordado para ser el sucesor de Muslera",
-      "publicacion": "2026-12-27T09:21:43-03:00",
-      "actualizacion": "2026-12-27T09:21:43-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/talleres/talleres-frank-kudelka-primera-entrenamiento_0_bRnqblU9OY.html",
-      "titulo": "Kudelka dirigió su primera práctica en Talleres: \"Vengo a que seamos mejores\"",
-      "publicacion": "2026-12-27T08:35:04-03:00",
-      "actualizacion": "2026-12-27T08:35:04-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/futbol-internacional/brighton-premier-league-champions-league-alexis-mac-allister-valentin-barco_0_1OjetLmWkG.html",
-      "titulo": "Scouts por todo el mundo, big data y un dueño jugador de póker: el método Brighton sensación en la Premier League",
-      "publicacion": "2026-12-27T07:54:54-03:00",
-      "actualizacion": "2026-12-27T07:54:54-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/futbol-internacional/dylan-aquino-gol-union-saint-gilloise-lanus-video_0_XLGRfkAcbf.html",
-      "titulo": "Supo ser la joya de Lanús, fue vendido en una cifra millonaria y marcó su primer gol en la liga de Bélgica",
-      "publicacion": "2026-12-27T07:52:58-03:00",
-      "actualizacion": "2026-12-27T08:04:22-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/agenda-deportiva/agenda-ole-futbol-domingo-27-diciembre-2026-manchester-united-arsenal-cristiano-ronaldo-mauricio-pochettino_0_D35vsROGLZ.html",
-      "titulo": "Manchester United, Chelsea, Arsenal y Cristiano Ronaldo: la agenda del fútbol de este domingo 27 de diciembre",
-      "publicacion": "2026-12-27T07:00:51-03:00",
-      "actualizacion": "2026-12-27T07:00:51-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/river-plate/cristianmedina-nicolastagliafico-leonardoponzio-stefanodicarlo-alexarce-yassinebounou-alvaromontoro-maurocoronel-lucasmartinezquarta-franciscoalvarez_0_WiHJAyrVeo.html",
-      "titulo": "El mapa del mercado de River: quiénes pueden llegar y de qué depende",
-      "publicacion": "2026-12-27T06:00:49-03:00",
-      "actualizacion": "2026-12-27T06:00:49-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/racing/racing-mostaza-merlo-2001_0_XsFgXhIQaK.html",
-      "titulo": "Mostaza Merlo, con Olé, a 25 años del título: de \"en la décima fecha dije que seríamos campeones\" a \"cada frase que digo se cumple\"",
-      "publicacion": "2026-12-27T00:11:34-03:00",
-      "actualizacion": "2026-12-27T15:09:39-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/argentinos/oficial-argentinos-juniors-presento-primer-refuerzo-temporada-2027-fernando-martinez_0_lsatEHAhPL.html",
-      "titulo": "Oficial: Argentinos Juniors presentó a su primer refuerzo para 2027",
-      "publicacion": "2026-12-26T23:27:53-03:00",
-      "actualizacion": "2026-12-26T23:27:53-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/futbol-internacional/video-yan-diomande-real-madrid-costa-marfil-evacuado-recital-paso_0_aIIArSAoOA.html",
-      "titulo": "Video: el jugador del Real Madrid que tuvo que ser evacuado de un recital por una avalancha de fanáticos",
-      "publicacion": "2026-12-26T23:03:38-03:00",
-      "actualizacion": "2026-12-26T23:03:38-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/futbol-internacional/lula-elogio-messi-dio-tajante-opinion-ultimo-crack-salio-brasil_0_9uA3IUF2et.html",
-      "titulo": "Lula elogió a Messi y dio su tajante opinión sobre quién es el último crack que salió de Brasil...",
-      "publicacion": "2026-12-26T22:28:27-03:00",
-      "actualizacion": "2026-12-26T22:39:55-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/independiente-rivadavia/alfredo-berti-palpito-cruce-fase-previa-libertadores-independiente-rivadavia-the-strongest-dijo_0_ODV5VLxheP.html",
-      "titulo": "Berti palpitó el cruce de Independiente Rivadavia en la Fase Previa de Libertadores: \"Va a ser una llave difícil\"",
-      "publicacion": "2026-12-26T22:05:03-03:00",
-      "actualizacion": "2026-12-26T22:05:03-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/futbol-ascenso/pablolavallen-ferro-primeradivision-primeranacional-reducido-ascenso_0_kL1dpQZKxr.html",
-      "titulo": "Pablo Lavallén con Olé: \"Hoy mi único sueño es devolver a Ferro a Primera\"",
-      "publicacion": "2026-12-26T21:40:19-03:00",
-      "actualizacion": "2026-12-26T21:40:19-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/futbol-internacional/inglaterra/video-insolito-gol-notts-county-efl-league-one-tercera-division-inglaterra-blooper-arquero_0_KCtRP3GvmF.html",
-      "titulo": "Video: con doble blooper del arquero, el insólito gol del Notts County en el ascenso de Inglaterra",
-      "publicacion": "2026-12-26T21:01:22-03:00",
-      "actualizacion": "2026-12-26T21:01:22-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/fuera-de-juego/edwin-van-der-sar-fotos-calafate-santa-cruz-glaciar-perito-moreno_0_1DpgNcqMaD.html",
-      "titulo": "Van der Sar, de recorrida por Argentina: sus fotos en la Patagonia después de la despedida de Tevez",
-      "publicacion": "2026-12-26T21:00:33-03:00",
-      "actualizacion": "2026-12-26T21:02:11-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/estudiantes/tomas-palacios-operacion-rodilla-estudiantes-compra_0_nMY574RlRi.html",
-      "titulo": "Tomás Palacios fue operado de la rodilla: se pierde el inicio de la pretemporada",
-      "publicacion": "2026-12-26T20:39:11-03:00",
-      "actualizacion": "2026-12-26T20:39:11-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/fuera-de-juego/flaco-lopez-homenaje-corrientes-sanlorenzo-mural_0_FFioOnZ7NM.html",
-      "titulo": "El Flaco López fue homenajeado en su pueblo en Corrientes",
-      "publicacion": "2026-12-26T20:14:45-03:00",
-      "actualizacion": "2026-12-26T20:14:45-03:00",
-      "estado_fecha": "anterior, actualización no confirmada"
-    },
-    {
-      "url": "https://www.ole.com.ar/boca-juniors/vuelven-van-boca-analiza-ofertas-jugadores-vasco-cuenta_0_ZTGVppJwYx.html",
-      "titulo": "Vuelven y se van: Boca analiza ofertas por dos jugadores que el Vasco no tiene en cuenta",
-      "publicacion": "2026-12-26T20:10:13-03:00",
-      "actualizacion": "2026-12-26T20:11:27-03:00",
       "estado_fecha": "anterior, actualización no confirmada"
     }
   ]
